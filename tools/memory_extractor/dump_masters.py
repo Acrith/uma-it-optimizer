@@ -83,7 +83,8 @@ TEXT_CAT = {
 
 # Scenario id -> Global display name. Derived from release-date + champion
 # title cross-reference (see the SQL exploration in the commit that added
-# this file). single_mode_scenario contains 4 rows currently.
+# this file). single_mode_scenario contains 4 rows currently; a later one (Grandmasters, 5) is named by its
+# text_data title when this map has no entry for it.
 SCENARIO_NAMES = {
     1: "URA Finale",
     2: "Unity Cup",
@@ -370,11 +371,17 @@ def dump(mdb_path: Path, out_path: Path) -> dict:
 
         # ── scenarios ──────────────────────────────────────────────────
         scenarios: dict[str, dict] = {}
+        # A scenario the map doesn't name goes by the game's own title for it (text_data 119, its first line:
+        # "Grandmasters\\nLegacies Immortal" -> "Grandmasters"), not "?scenario:5" (2026-11-27, before Grandmasters).
+        scenario_text = {
+            int(i): str(t).replace("\\n", "\n").split("\n")[0].strip()
+            for i, t in con.execute('SELECT "index", text FROM text_data WHERE category = 119')
+        }
         for r in con.execute("SELECT id, sort_id, start_date FROM single_mode_scenario"):
             sid = r["id"]
             scenarios[str(sid)] = {
                 "id": sid,
-                "name": SCENARIO_NAMES.get(sid, f"?scenario:{sid}"),
+                "name": SCENARIO_NAMES.get(sid) or scenario_text.get(sid) or f"?scenario:{sid}",
                 "sort_id": r["sort_id"],
                 "released_at": datetime.fromtimestamp(r["start_date"], tz=timezone.utc).date().isoformat(),
             }
