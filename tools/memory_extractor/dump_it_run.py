@@ -16,6 +16,7 @@ veteran list, aimed at IT-run data instead). Class layout tied to the
 """
 from __future__ import annotations
 import json
+import os
 import sys
 import time
 import traceback
@@ -53,7 +54,10 @@ if getattr(sys, "frozen", False):
 
 RUNS_DIR = BASE_DIR / "runs"
 CONFIG_PATH = BASE_DIR / "uma-it-config.json"
-PROCESS_NAME = "UmamusumePrettyDerby.exe"
+# UMA_PROCESS: another client to read, e.g. the JP Steam one (UmamusumePrettyDerby_Jpn.exe, 2026-11-27: the owner's
+# JP account, for Grandmasters before Global has it); its runs are tagged by that client's server.
+PROCESS_NAME = os.environ.get("UMA_PROCESS") or "UmamusumePrettyDerby.exe"
+SERVER = "jp" if PROCESS_NAME.lower().startswith("umamusumeprettyderby_jpn") else "global"
 WAIT_POLL_SECONDS = 2.0
 WAIT_MAX_SECONDS = 300  # 5 min — plenty of time to launch + navigate
 UPLOAD_TIMEOUT_SECONDS = 30
@@ -905,10 +909,9 @@ def main() -> int:
         print("[!] Finish an IT run, reach the Training Log popup, and try again.")
         return 6
 
-    # The game server: this tool attaches to the Steam Global client only
-    # (PROCESS_NAME), so its runs are Global's. The site keeps Global and JP
-    # apart (uma-it-web services/servers.py).
-    result["server"] = "global"
+    # The game server: the Steam Global client unless UMA_PROCESS names the JP
+    # one. The site keeps Global and JP apart (uma-it-web services/servers.py).
+    result["server"] = SERVER
 
     RUNS_DIR.mkdir(exist_ok=True)
     out_path = RUNS_DIR / _output_name(result)
