@@ -1,0 +1,950 @@
+[umamusume] Gallop.MasterRaceJikkyoBaseVenus.RaceJikkyoBaseVenus
+    Id:System.Int32, Mode:System.Int32, SubMode:System.Int32, SubModeJump:System.Int32, Situation:System.Int32, SubSituation:System.Int32, SituationEnd:System.Int32, DisableReentrySituation:System.Int32, Trigger0:System.Int32, Trigger1:System.Int32, Trigger2:System.Int32, Trigger3:System.Int32, Trigger4:System.Int32, Trigger5:System.Int32, Trigger6:System.Int32, Trigger7:System.Int32, Trigger8:System.Int32, Trigger9:System.Int32, MessageGroup:System.Int32, CommentGroup:System.Int32, Priority:System.Int32, Per:System.Int32, Immediate:System.Int32, Discard:System.Int32, Tension:System.Int32, CameraId:System.Int32, CameraHorse1:System.Int32, CameraHorse2:System.Int32, DisableReuse:System.Int32
+[umamusume] Gallop.MasterRaceJikkyoBaseVenus
+    _db:Gallop.MasterRaceDatabase, _preloaded:System.Boolean, _notFounds:System.Collections.Generic.HashSet<System.Int32>, _lazyPrimaryKeyDictionary:System.Collections.Generic.Dictionary<System.Int32,Gallop.MasterRaceJikkyoBaseVenus.RaceJikkyoBaseVenus>
+[umamusume] Gallop.MasterSingleModeVenusCrystalGroup.SingleModeVenusCrystalGroup
+    Id:System.Int32, CharaId:System.Int32, VenusLevel:System.Int32, PassiveEffectGroupId:System.Int32, ActiveEffectGroupId:System.Int32, ActiveEffectTurn:System.Int32
+[umamusume] Gallop.MasterSingleModeVenusCrystalGroup
+    _db:Gallop.MasterSingleModeDatabase, _notFounds:System.Collections.Generic.HashSet<System.Int32>, _lazyPrimaryKeyDictionary:System.Collections.Generic.Dictionary<System.Int32,Gallop.MasterSingleModeVenusCrystalGroup.SingleModeVenusCrystalGroup>, _dictionaryWithCharaId:System.Collections.Generic.Dictionary<System.Int32,System.Collections.Generic.List<Gallop.MasterSingleModeVenusCrystalGroup.SingleModeVenusCrystalGroup>>
+[umamusume] Gallop.MasterSingleModeVenusSpiritEffect.SingleModeVenusSpiritEffect
+    Id:System.Int32, SpiritEffectGroupId:System.Int32, EffectType:System.Int32, EffectValue1:System.Int32, EffectValue2:System.Int32, EffectValue3:System.Int32, EffectValue4:System.Int32
+[umamusume] Gallop.MasterSingleModeVenusSpiritEffect
+    _db:Gallop.MasterSingleModeDatabase, _notFounds:System.Collections.Generic.HashSet<System.Int32>, _lazyPrimaryKeyDictionary:System.Collections.Generic.Dictionary<System.Int32,Gallop.MasterSingleModeVenusSpiritEffect.SingleModeVenusSpiritEffect>, _dictionaryWithSpiritEffectGroupId:System.Collections.Generic.Dictionary<System.Int32,System.Collections.Generic.List<Gallop.MasterSingleModeVenusSpiritEffect.SingleModeVenusSpiritEffect>>
+[umamusume] Gallop.MasterSingleModeVenusSpiritGroup.SingleModeVenusSpiritGroup
+    SpiritId:System.Int32, CharaId:System.Int32, BonusGroup:System.Int32, SpiritEffectGroupId1:System.Int32, SpiritEffectGroupId2:System.Int32, SpiritEffectGroupId3:System.Int32, SpiritEffectGroupId4:System.Int32, SpiritEffectGroupId5:System.Int32
+[umamusume] Gallop.MasterSingleModeVenusSpiritGroup
+    _db:Gallop.MasterSingleModeDatabase, _notFounds:System.Collections.Generic.HashSet<System.Int32>, _lazyPrimaryKeyDictionary:System.Collections.Generic.Dictionary<System.Int32,Gallop.MasterSingleModeVenusSpiritGroup.SingleModeVenusSpiritGroup>
+[umamusume] Gallop.MasterSingleModeVenusSpraceData.SingleModeVenusSpraceData
+    Id:System.Int32, RaceGroupId:System.Int32, TurnNum:System.Int32
+[umamusume] Gallop.MasterSingleModeVenusSpraceData.<>c
+[umamusume] Gallop.MasterSingleModeVenusSpraceData
+    _db:Gallop.MasterSingleModeDatabase, _preloaded:System.Boolean, _notFounds:System.Collections.Generic.HashSet<System.Int32>, _lazyPrimaryKeyDictionary:System.Collections.Generic.Dictionary<System.Int32,Gallop.MasterSingleModeVenusSpraceData.SingleModeVenusSpraceData>, _scheduleList:System.Collections.Generic.List<Gallop.MasterSingleModeVenusSpraceData.SingleModeVenusSpraceData>
+[umamusume] Gallop.TempData.SingleModeTempData.VenusInfo
+    StablesPanelBadgeFlashTurn:System.Int32
+[umamusume] Gallop.WorkSingleModeData
+    _autoPlayDefaultPlanArray:Gallop.SingleModeAutoPlayDefaultPlan[], _autoPlayCustomPlanArray:Gallop.SingleModeAutoPlayCustomPlan[], _autoPlaySelectedPlanId:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _storyInfoListDic:System.Collections.Generic.Dictionary<Gallop.SingleModeEventPlayTiming,System.Collections.Generic.List<Gallop.WorkSingleModeData.EventInfo>>, _isExistPlayingData:System.Boolean, _isPlaying:System.Boolean, _totalTurnNum:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, <Character>k__BackingField:Gallop.WorkSingleModeCharaData, _raceConditions:System.Collections.Generic.List<Gallop.WorkSingleModeData.RaceCondition>, _homeInfo:Gallop.WorkSingleModeHomeInfo, <HomeInfoData>k__BackingField:Gallop.WorkSingleModeHomeInfoData, _addMusicId:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _state:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _playingState:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _scenarioIdList:System.Collections.Generic.List<CodeStage.AntiCheat.ObscuredTypes.ObscuredInt>, _difficultyInfoList:System.Collections.Generic.List<Gallop.WorkSingleModeData.DifficultyInfo>, _changeParameterInfo:Gallop.WorkSingleModeChangeParameterInfo, _raceHistoryInfoList:System.Collections.Generic.List<Gallop.SingleModeUtils.RaceHistoryInfo>, <WinSaddleArray>k__BackingField:Gallop.MasterSingleModeWinsSaddle.SingleModeWinsSaddle[], GroupLogPool:Gallop.SingleModeLogPool, _isStepTurn:CodeStage.AntiCheat.ObscuredTypes.ObscuredBool, <IsStepTurnByStory>k__BackingField:CodeStage.AntiCheat.ObscuredTypes.ObscuredBool, <IsDisplayedRouteClear>k__BackingField:CodeStage.AntiCheat.ObscuredTypes.ObscuredBool, <IsForceChangeViewMonthStartView>k__BackingField:CodeStage.AntiCheat.ObscuredTypes.ObscuredBool, <SelectedTrainingCommandId>k__BackingField:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, <RentalCount>k__BackingField:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _prevFreeRentalTime:CodeStage.AntiCheat.ObscuredTypes.ObscuredLong, _successionEventInfo:Gallop.WorkSingleModeData.SuccessionEventInfo, <RaceStartResultInfoData>k__BackingField:Gallop.WorkSingleModeData.RaceStartResultInfo, RacePieceCampaignInfoList:System.Collections.Generic.List<Gallop.WorkSingleModeData.RacePieceCampaignInfo>, StoryEventBonusDict:System.Collections.Generic.Dictionary<System.Int32,Gallop.StoryEvent.EventBonusInfo>, <ResumeFactorSelect>k__BackingField:Gallop.SingleModeFactorSelectCommon, <SkillUpgradeFactorSelect>k__BackingField:Gallop.SingleModeFactorSelectCommon, _fixedTurnCharaSeed:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _raceRewardLimitMoreInfoList:System.Collections.Generic.List<Gallop.WorkSingleModeData.RaceRewardLimitMoreInfo>, EventChoiceRewardDict:System.Collections.Generic.Dictionary<CodeStage.AntiCheat.ObscuredTypes.ObscuredInt,Gallop.WorkSingleModeData.EventChoiceReward>, _cachedRewardEventId:System.Int32, _upgradableSuccessionSkillIdArray:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt[], _defaultRunningStyleArray:Gallop.DefaultRunningStyle[], <IsUmaplan>k__BackingField:CodeStage.AntiCheat.ObscuredTypes.ObscuredBool, <EffectedTrainerSkillIdArray>k__BackingField:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt[], _logAdditiveBuffer:System.String, <SkillFilterSetting>k__BackingField:Gallop.WorkSingleModeData.WorkSingleModeSkillFilterSetting
+[umamusume] Gallop.WorkSingleModeChangeParameterInfoScenarioVenus.<>c
+[umamusume] Gallop.WorkSingleModeChangeParameterInfoScenarioVenus.<>c__DisplayClass14_0
+    exceptSpiritNumList:System.Collections.Generic.List<System.Int32>
+[umamusume] Gallop.WorkSingleModeChangeParameterInfoScenarioVenus.<>c__DisplayClass14_1
+    destSpiritInfo:Gallop.SingleModeVenusSpiritInfo
+[umamusume] Gallop.WorkSingleModeChangeParameterInfoScenarioVenus.<>c__DisplayClass17_0
+    destVenusCharaInfo:Gallop.SingleModeVenusCharaInfo
+[umamusume] Gallop.WorkSingleModeChangeParameterInfoScenarioVenus
+    _spiritInfoList:System.Collections.Generic.List<Gallop.SingleModeVenusSpiritInfo>, _appearVenus:CodeStage.AntiCheat.ObscuredTypes.ObscuredBool, _usedSpirit:CodeStage.AntiCheat.ObscuredTypes.ObscuredBool, _infoLevelUp:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt
+[umamusume] Gallop.WorkSingleModeCharaData
+    _id:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _cardId:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _cardData:Gallop.MasterCardData.CardData, _cardRarityData:Gallop.MasterCardRarityData.CardRarityData, <SuccessionTrainedCharaInfoFirst>k__BackingField:Gallop.WorkSingleModeCharaData.SuccessionCharaInfo, <SuccessionTrainedCharaInfoSecond>k__BackingField:Gallop.WorkSingleModeCharaData.SuccessionCharaInfo, <TalentLevel>k__BackingField:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, <LimitBreakCount>k__BackingField:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, SaveNickNameId:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, AcquiredNickNameIdArray:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt[], <EquipSupportCardArray>k__BackingField:Gallop.WorkSingleModeCharaData.EquipSupportCard[], _charaGrade:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, <ChangedModelDressId>k__BackingField:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _hp:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _maxHp:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _speed:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _stamina:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _power:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _guts:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _wiz:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, <MaxSpeed>k__BackingField:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, <MaxStamina>k__BackingField:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, <MaxPower>k__BackingField:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, <MaxGuts>k__BackingField:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, <MaxWiz>k__BackingField:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, <DefaultMaxSpeed>k__BackingField:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, <DefaultMaxStamina>k__BackingField:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, <DefaultMaxPower>k__BackingField:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, <DefaultMaxGuts>k__BackingField:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, <DefaultMaxWiz>k__BackingField:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _entryProgramId:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _scenarioId:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _difficultyId:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _difficulty:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _isDifficultyTpBoost:CodeStage.AntiCheat.ObscuredTypes.ObscuredBool, _routeId:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _startTime:CodeStage.AntiCheat.ObscuredTypes.ObscuredString, <TrainingEventType>k__BackingField:Gallop.SingleModeDefine.TrainingEventType, _acquiredSkillList:System.Collections.Generic.List<Gallop.WorkSkillData.AcquiredSkill>, _disableSkillIdList:System.Collections.Generic.List<CodeStage.AntiCheat.ObscuredTypes.ObscuredInt>, _skillTipsList:System.Collections.Generic.List<Gallop.WorkSingleModeCharaData.SkillTips>, <SkillPoint>k__BackingField:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _trainingLevelDic:System.Collections.Generic.Dictionary<Gallop.TrainingDefine.TrainingCommandId,System.Int32>, <TrainingLevelInfoArray>k__BackingField:Gallop.TrainingLevelInfo[], _properDistanceShort:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _properDistanceMile:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _properDistanceMiddle:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _properDistanceLong:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _properRunningStyleNige:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _properRunningStyleSenko:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _properRunningStyleSashi:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _properRunningStyleOikomi:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _properGroundTurf:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _properGroundDirt:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _runningStyle:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _eventShortcutType:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _isShortCutAllEvent:CodeStage.AntiCheat.ObscuredTypes.ObscuredBool, _fanCount:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _evaluationList:System.Collections.Generic.List<Gallop.WorkSingleModeCharaData.Evaluation>, _reservedRaceProgramId:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, <UpdateReservedPaceProgramId>k__BackingField:Gallop.EventSubject<System.Int32>, _motivation:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, _charaEffectIdArray:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt[], _routeRaceIdArray:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt[], SuccessionFactor:Gallop.WorkSingleModeCharaData.SuccessionFactorInfo, <IsShortRace>k__BackingField:CodeStage.AntiCheat.ObscuredTypes.ObscuredBool, <ScenarioProgress>k__BackingField:CodeStage.AntiCheat.ObscuredTypes.ObscuredInt, GuestOutingInfoList:System.Collections.Generic.List<Gallop.WorkSingleModeCharaData.GuestOutingInfo>, <Race>k__BackingField:Gallop.WorkSingleModeRaceData, SkillUpgradeList:System.Collections.Generic.List<Gallop.WorkSingleModeCharaData.SkillUpgradeCondition>, <WorkScenarioURA>k__BackingField:Gallop.WorkSingleModeScenarioURA, <TeamRace>k__BackingField:Gallop.WorkSingleModeScenarioTeamRace, <RaceReserveContext>k__BackingField:Gallop.SingleModeRaceReserve.Context, <WorkScenarioFree>k__BackingField:Gallop.WorkSingleModeScenarioFree, <ScenarioLive>k__BackingField:Gallop.WorkSingleModeScenarioLive, <ScenarioSport>k__BackingField:Gallop.WorkSingleModeScenarioSport, <ScenarioCook>k__BackingField:Gallop.WorkSingleModeScenarioCook, <ScenarioArc>k__BackingField:Gallop.WorkSingleModeScenarioArc, <ScenarioBreeders>k__BackingField:Gallop.WorkSingleModeScenarioBreeders, <ScenarioFesta>k__BackingField:Gallop.WorkSingleModeScenarioFesta, <ScenarioLegend>k__BackingField:Gallop.WorkSingleModeScenarioLegend, <ScenarioMecha>k__BackingField:Gallop.WorkSingleModeScenarioMecha, <ScenarioOnsen>k__BackingField:Gallop.WorkSingleModeScenarioOnsen, <ScenarioPioneer>k__BackingField:Gallop.WorkSingleModeScenarioPioneer, <ScenarioRamen>k__BackingField:Gallop.WorkSingleModeScenarioRamen, <ScenarioVenus>k__BackingField:Gallop.WorkSingleModeScenarioVenus
+[umamusume] Gallop.WorkSingleModeScenarioVenus.<>c
+[umamusume] Gallop.WorkSingleModeScenarioVenus.<>c__DisplayClass33_0
+    maxLevel:System.Int32
+[umamusume] Gallop.WorkSingleModeScenarioVenus
+    _spiritInfoArray:Gallop.SingleModeVenusSpiritInfo[], _venusSpiritActiveEffectInfoArray:Gallop.SingleModeVenusActiveSpiritEffect[], _venusCharaInfoArray:Gallop.SingleModeVenusCharaInfo[], _venusCharaCommandInfoArray:Gallop.SingleModeVenusCharaCommandInfo[], _venusRaceHistoryArray:Gallop.SingleModeVenusRaceHistory[], _raceStartInfo:Gallop.SingleRaceStartInfo, _raceScenario:CodeStage.AntiCheat.ObscuredTypes.ObscuredString, _venusRaceCondition:Gallop.SingleModeRaceCondition, _liveItemId:System.Int32, _raceRewardInfo:Gallop.CharaRaceReward
+[umamusume] Gallop.StaticVariableDefine.SingleMode.SingleModeScenarioVenusDefine
+[umamusume] Gallop.StaticVariableDefine.SingleMode.DialogSingleModeScenarioVenusVenusDetail
+[umamusume] Gallop.StaticVariableDefine.SingleMode.SingleModeScenarioVenusSpiritCutin
+[umamusume] Gallop.StaticVariableDefine.SingleMode.PartsSingleModeScenarioVenusUseVenusSpiritPerformance
+[umamusume] Gallop.StaticVariableDefine.SingleMode.PartsSingleModeScenarioVenusSpiritTreeSlot
+[umamusume] Gallop.RaceResultList.<ContinueRoutineVenus>d__273
+    <>1__state:System.Int32, <>2__current:System.Object, <>8__1:Gallop.RaceResultList.<>c__DisplayClass273_0, <homeInfo>5__2:Gallop.WorkSingleModeHomeInfo
+[umamusume] Gallop.SingleModeMainTrainingCuttController.TrainingCuttVenusController.<>c
+[umamusume] Gallop.SingleModeMainTrainingCuttController.TrainingCuttVenusController.<>c__DisplayClass11_0
+    resultFlash:Gallop.FlashPlayer
+[umamusume] Gallop.SingleModeMainTrainingCuttController.TrainingCuttVenusController.<>c__DisplayClass7_0
+    spiritFragmentMaxNum:System.Int32, spiritFragmentList:Gallop.PartsSingleModeScenarioVenusSpiritFragmentList, waitPlayGetSpirit:System.Boolean, <>4__this:Gallop.SingleModeMainTrainingCuttController.TrainingCuttVenusController, waitPlayOut:System.Boolean, <>9__7:System.Action, <>9__8:System.Action
+[umamusume] Gallop.SingleModeMainTrainingCuttController.TrainingCuttVenusController.<OnPlayTrainingCutEndWipeIn>d__8
+    <>1__state:System.Int32, <>2__current:System.Object, <>4__this:Gallop.SingleModeMainTrainingCuttController.TrainingCuttVenusController
+[umamusume] Gallop.SingleModeMainTrainingCuttController.TrainingCuttVenusController.<PlayTrainingCutt>d__7
+    <>1__state:System.Int32, <>2__current:System.Object, <>4__this:Gallop.SingleModeMainTrainingCuttController.TrainingCuttVenusController, <>8__1:Gallop.SingleModeMainTrainingCuttController.TrainingCuttVenusController.<>c__DisplayClass7_0, <singleModeChangeParameterInfo>5__2:Gallop.WorkSingleModeChangeParameterInfo, <scenarioVenusParts>5__3:Gallop.PartsSingleModeScenarioVenusMainView
+[umamusume] Gallop.SingleModeMainTrainingCuttController.TrainingCuttVenusController
+[umamusume] Gallop.AtlasSpritePath.SingleModeScenarioVenus
+[umamusume] Gallop.DialogSingleModeScenarioVenusActiveSpiritListModel.<>c
+[umamusume] Gallop.DialogSingleModeScenarioVenusActiveSpiritListModel.<>c__DisplayClass13_0
+    activeVenusPassiveMasterSingleModeVenusSpiritEffectList:System.Collections.Generic.List<Gallop.MasterSingleModeVenusSpiritEffect.SingleModeVenusSpiritEffect>
+[umamusume] Gallop.DialogSingleModeScenarioVenusActiveSpiritListModel.<>c__DisplayClass19_0
+    activeMasterSingleModeVenusSpiritEffectList:System.Collections.Generic.List<Gallop.MasterSingleModeVenusSpiritEffect.SingleModeVenusSpiritEffect>
+[umamusume] Gallop.DialogSingleModeScenarioVenusActiveSpiritListModel.<>c__DisplayClass1_0
+    currentTurn:System.Int32
+[umamusume] Gallop.DialogSingleModeScenarioVenusActiveSpiritListModel.<>c__DisplayClass9_0
+    venusCharaInfo:Gallop.SingleModeVenusCharaInfo
+[umamusume] Gallop.DialogSingleModeScenarioVenusActiveSpiritListModel
+[umamusume] Gallop.DialogSingleModeScenarioVenusActiveSpiritList.<>c
+[umamusume] Gallop.DialogSingleModeScenarioVenusActiveSpiritList
+    _venusSpiritEffectInfoRoot:UnityEngine.GameObject, _venusSpiritNameText:Gallop.TextCommon, _iconVenusSpirit:Gallop.PartsSingleModeScenarioVenusIconVenusSpirit, _effectDetailText:Gallop.TextCommon, _effectTurnText:Gallop.TextCommon, _nonActiveVenusSpiritEffectText:Gallop.TextCommon, _scrollItemRoot:UnityEngine.Transform, _model:Gallop.DialogSingleModeScenarioVenusActiveSpiritListModel
+[umamusume] Gallop.DialogSingleModeScenarioVenusScenarioRaceContinue.<>c__DisplayClass14_0
+    onClickRankList:System.Action<System.Action>, onCancel:System.Action
+[umamusume] Gallop.DialogSingleModeScenarioVenusScenarioRaceContinue.<>c__DisplayClass15_0
+    onClickReplay:System.Action, onClickRankList:System.Action
+[umamusume] Gallop.DialogSingleModeScenarioVenusScenarioRaceContinue.<>c__DisplayClass16_0
+    <>4__this:Gallop.DialogSingleModeScenarioVenusScenarioRaceContinue, dialog:Gallop.DialogCommon, <>9__1:System.Action, <>9__2:System.Action<Gallop.DialogCommonBase>, <>9__3:System.Action
+[umamusume] Gallop.DialogSingleModeScenarioVenusScenarioRaceContinue.<>c__DisplayClass16_1
+    exchangeDialogBase:Gallop.DialogCommonBase, exchangeDialog:Gallop.DialogCommon, CS$<>8__locals1:Gallop.DialogSingleModeScenarioVenusScenarioRaceContinue.<>c__DisplayClass16_0
+[umamusume] Gallop.DialogSingleModeScenarioVenusScenarioRaceContinue
+    _horseName:Gallop.TextCommon, _raceOrderIcon:Gallop.RaceNumberIcon, _raceResultOrderIcon:Gallop.ImageCommon, _replayButton:Gallop.ButtonCommon, _raceResultInfoButton:Gallop.ButtonCommon, _partsSingleModeRaceContinueItem:Gallop.PartsSingleModeRaceContinueItem, _partsSingleModeRaceContinueItemNewParts:Gallop.PartsSingleModeRaceContinueItem, _skillSelectButton:Gallop.ButtonCommon, _onContinue:System.Action, _onCancel:System.Action, _onErrorExchangeItemListUpdate:System.Action
+[umamusume] Gallop.DialogSingleModeScenarioVenusScenarioRaceList.<>c__DisplayClass21_0
+    listItem:Gallop.PartsSingleModeScenarioVenusScenarioRaceListItem, <>4__this:Gallop.DialogSingleModeScenarioVenusScenarioRaceList
+[umamusume] Gallop.DialogSingleModeScenarioVenusScenarioRaceList.<>c__DisplayClass26_0
+    dialogComponent:Gallop.DialogSingleModeScenarioVenusScenarioRaceList
+[umamusume] Gallop.DialogSingleModeScenarioVenusScenarioRaceList
+    _button:Gallop.ButtonCommon, _currentLogoImage:Gallop.RawImageCommon, _nextLogoImage:Gallop.RawImageCommon, _logoAnimation:Gallop.TweenAnimationTimelineComponent, _raceListItemArray:Gallop.PartsSingleModeScenarioVenusScenarioRaceListItem[], _animatorInstance:UnityEngine.Animator, _closeDialog:System.Action, _dialog:Gallop.DialogCommon, _dialogData:Gallop.DialogCommon.Data, _parentCanvas:UnityEngine.Canvas, _baseCanvas:UnityEngine.Canvas, _isLast:System.Boolean, _currentRaceListItem:Gallop.PartsSingleModeScenarioVenusScenarioRaceListItem, _nextRaceListItem:Gallop.PartsSingleModeScenarioVenusScenarioRaceListItem
+[umamusume] Gallop.DialogSingleModeScenarioVenusScenarioRaceSchedule
+    _logoImage:Gallop.RawImageCommon, _tazunaMessage:Gallop.TazunaMessageBalloon, _raceListItemArray:Gallop.PartsSingleModeScenarioVenusScenarioRaceListItem[]
+[umamusume] Gallop.DialogSingleModeScenarioVenusSpiritAcquired.<>c
+[umamusume] Gallop.DialogSingleModeScenarioVenusSpiritAcquired
+    _titleImage:Gallop.RawImageCommon, _image:Gallop.RawImageCommon, _iconVenusSpirit:Gallop.PartsSingleModeScenarioVenusIconVenusSpirit, _onClickDecide:System.Action
+[umamusume] Gallop.DialogSingleModeScenarioVenusSpiritActivateConfirmModel.<>c
+[umamusume] Gallop.DialogSingleModeScenarioVenusSpiritActivateConfirmModel
+[umamusume] Gallop.DialogSingleModeScenarioVenusSpiritActivateConfirm
+    _venusSpiritNameText:Gallop.TextCommon, _iconVenusSpirit:Gallop.PartsSingleModeScenarioVenusIconVenusSpirit, _effectDetailText:Gallop.TextCommon, _effectTurnText:Gallop.TextCommon, _venusLevelDetailButton:Gallop.ButtonCommon, _venusLevelBefore:Gallop.TextCommon, _venusLevelAfter:Gallop.TextCommon, _venusLevelMaxObject:UnityEngine.GameObject, _venusLevelArrowRoot:UnityEngine.GameObject, _model:Gallop.DialogSingleModeScenarioVenusSpiritActivateConfirmModel, _onClickDecide:System.Action<Gallop.DialogCommon>
+[umamusume] Gallop.DialogSingleModeScenarioVenusSpiritEffectDetailModel.<>c
+[umamusume] Gallop.DialogSingleModeScenarioVenusSpiritEffectDetailModel
+    _enableAcquireSpirit:System.Boolean, _enableTatSpiritIcon:System.Boolean, _spiritInfo:Gallop.SingleModeVenusSpiritInfo
+[umamusume] Gallop.DialogSingleModeScenarioVenusSpiritEffectDetail
+    _normalSpiritRoot:UnityEngine.GameObject, _iconSpirit:Gallop.PartsSingleModeScenarioVenusIconSpirit, _iconSpiritImage:Gallop.ImageCommon, _iconFragment:Gallop.PartsSingleModeScenarioVenusIconFragment, _iconFragmentImage:Gallop.ImageCommon, _spiritNameText:Gallop.TextCommon, _spiritEffectText:Gallop.TextCommon, _venusSpiritRoot:UnityEngine.GameObject, _iconVenusSpirit:Gallop.PartsSingleModeScenarioVenusIconVenusSpirit, _iconVenusSpiritImage:Gallop.ImageCommon, _venusSpiritNameText:Gallop.TextCommon, _venusSpiritEffectText:Gallop.TextCommon, _venusSpiritEffectTurnText:Gallop.TextCommon, _venusSpiritEnableAcquireTextRoot:UnityEngine.Transform, _venusSpiritEnableAcquireTextCanvas:UnityEngine.Canvas, _model:Gallop.DialogSingleModeScenarioVenusSpiritEffectDetailModel, _onClickDecide:System.Action, _spiritEnableAcquireText:UnityEngine.GameObject
+[umamusume] Gallop.DialogSingleModeScenarioVenusSpiritHistoryModel.<>c
+[umamusume] Gallop.DialogSingleModeScenarioVenusSpiritHistoryModel.<>c__DisplayClass11_0
+    <>4__this:Gallop.DialogSingleModeScenarioVenusSpiritHistoryModel, callback:System.Action
+[umamusume] Gallop.DialogSingleModeScenarioVenusSpiritHistoryModel
+    _spiritHistoryInfoArray:Gallop.SingleModeVenusSpiritHistoryInfo[], _currentScrollIndex:System.Int32
+[umamusume] Gallop.DialogSingleModeScenarioVenusSpiritHistory.<>c
+[umamusume] Gallop.DialogSingleModeScenarioVenusSpiritHistory.<ScrollLockGameCanvasCoroutine>d__26
+    <>1__state:System.Int32, <>2__current:System.Object, <>4__this:Gallop.DialogSingleModeScenarioVenusSpiritHistory
+[umamusume] Gallop.DialogSingleModeScenarioVenusSpiritHistory
+    _contentsRoot:UnityEngine.GameObject, _nonSpiritInfoText:UnityEngine.GameObject, _nonSpiritNoticeText:UnityEngine.GameObject, _venusSpiritIconImage:Gallop.ImageCommon, _venusSpiritNameText:Gallop.TextCommon, _spiritHistoryListCarouselScroll:Gallop.PartsSingleModeScenarioVenusSpiritHistoryCarouselScroll, _pageDot:Gallop.PageDot, _leftArrowButton:Gallop.ButtonCommon, _rightArrowButton:Gallop.ButtonCommon, _model:Gallop.DialogSingleModeScenarioVenusSpiritHistoryModel, _pageDotArray:Gallop.PageDot[]
+[umamusume] Gallop.DialogSingleModeScenarioVenusSpiritTreeModel.<>c
+[umamusume] Gallop.DialogSingleModeScenarioVenusSpiritTreeModel
+[umamusume] Gallop.DialogSingleModeScenarioVenusSpiritTree.<>c
+[umamusume] Gallop.DialogSingleModeScenarioVenusSpiritTree.<>c__DisplayClass34_0
+    <>4__this:Gallop.DialogSingleModeScenarioVenusSpiritTree, dialogSingleModeScenarioVenusSpiritActivateConfirm:Gallop.DialogCommon
+[umamusume] Gallop.DialogSingleModeScenarioVenusSpiritTree.<>c__DisplayClass35_0
+    venusId:System.Int32, cutin:Gallop.SingleModeScenarioVenusSpiritCutin, <>4__this:Gallop.DialogSingleModeScenarioVenusSpiritTree, beforeVenusCharaInfo:Gallop.SingleModeVenusCharaInfo, <>9__2:System.Action, <>9__6:System.Action, <>9__4:System.Action, <>9__3:System.Action
+[umamusume] Gallop.DialogSingleModeScenarioVenusSpiritTree.<>c__DisplayClass36_0
+    <>4__this:Gallop.DialogSingleModeScenarioVenusSpiritTree, onComplete:System.Action
+[umamusume] Gallop.DialogSingleModeScenarioVenusSpiritTree.<>c__DisplayClass42_0
+    model:Gallop.DialogSingleModeScenarioVenusSpiritHistoryModel
+[umamusume] Gallop.DialogSingleModeScenarioVenusSpiritTree
+    _canvas:UnityEngine.Canvas, _tatRootCanvas:UnityEngine.Canvas, _venusCharaInfoArray:Gallop.PartsSingleModeScenarioVenusCharaInfo[], _spiritTree:Gallop.PartsSingleModeScenarioVenusSpiritTree, _backgroundImage:Gallop.RawImageCommon, _tatRoot:UnityEngine.Transform, _activeSpiritButton:Gallop.ButtonCommon, _spiritHistoryButton:Gallop.ButtonCommon, _model:Gallop.DialogSingleModeScenarioVenusSpiritTreeModel, _isPlayingSpiritActiveAnim:System.Boolean, _acquiredText:UnityEngine.GameObject, _activeText:UnityEngine.GameObject, _bgEffect:UnityEngine.GameObject
+[umamusume] Gallop.DialogSingleModeScenarioVenusVenusDetail
+    _tab:Gallop.FlickToggleGroupCommon, _tabNameTextArray:Gallop.TextCommon[], _flickableObject:Gallop.FlickableObject, _itemArray:Gallop.PartsSingleModeScenarioVenusVenusInfo[]
+[umamusume] Gallop.DialogSingleModeScenarioVenusVenusLevelDetailModel.<>c
+[umamusume] Gallop.DialogSingleModeScenarioVenusVenusLevelDetailModel.<>c__DisplayClass0_0
+    venusCharaId:System.Int32
+[umamusume] Gallop.DialogSingleModeScenarioVenusVenusLevelDetailModel
+    <CharaId>k__BackingField:System.Int32, <Level>k__BackingField:System.Int32, _maxLevel:System.Int32
+[umamusume] Gallop.DialogSingleModeScenarioVenusVenusLevelDetail.<>c
+[umamusume] Gallop.DialogSingleModeScenarioVenusVenusLevelDetail
+    _headerImage:Gallop.RawImageCommon, _headerLevel:Gallop.TextCommon, _headerLevelMaxObject:UnityEngine.GameObject, _itemBase:Gallop.PartsSingleModeScenarioVenusVenusLevelListItem
+[umamusume] Gallop.PartsSingleModeScenarioVenusActiveSpiritEffectListItemModel.DefineSpiritEffectType
+    value__:System.Int32
+[umamusume] Gallop.PartsSingleModeScenarioVenusActiveSpiritEffectListItemModel.<>c
+[umamusume] Gallop.PartsSingleModeScenarioVenusActiveSpiritEffectListItemModel.<>c__DisplayClass16_0
+    venusCharaInfo:Gallop.SingleModeVenusCharaInfo, <>4__this:Gallop.PartsSingleModeScenarioVenusActiveSpiritEffectListItemModel
+[umamusume] Gallop.PartsSingleModeScenarioVenusActiveSpiritEffectListItemModel
+    _spiritEffectType:Gallop.PartsSingleModeScenarioVenusActiveSpiritEffectListItemModel.DefineSpiritEffectType, _masterSingleModeVenusSpiritEffectList:System.Collections.Generic.List<Gallop.MasterSingleModeVenusSpiritEffect.SingleModeVenusSpiritEffect>
+[umamusume] Gallop.PartsSingleModeScenarioVenusActiveSpiritEffectListItem.<>c
+[umamusume] Gallop.PartsSingleModeScenarioVenusActiveSpiritEffectListItem
+    _spiritEffectText:Gallop.TextCommon, _spiritEffectValueText:Gallop.TextCommon, _venusIconRoot:UnityEngine.GameObject, _venusIconArray:Gallop.ImageCommon[], _model:Gallop.PartsSingleModeScenarioVenusActiveSpiritEffectListItemModel
+[umamusume] Gallop.PartsSingleModeScenarioVenusCharaInfo.DefineVenusCharaId
+    value__:System.Int32
+[umamusume] Gallop.PartsSingleModeScenarioVenusCharaInfo
+    _venusCharaId:Gallop.PartsSingleModeScenarioVenusCharaInfo.DefineVenusCharaId, _venusLevelIconImage:Gallop.ImageCommon, _button:Gallop.ButtonCommon, _partsSingleModeScenarioVenusCharaLevelText:Gallop.PartsSingleModeScenarioVenusCharaLevelText
+[umamusume] Gallop.PartsSingleModeScenarioVenusCharaLevelText.<>c
+[umamusume] Gallop.PartsSingleModeScenarioVenusCharaLevelText.<WaitCallback>d__13
+    <>1__state:System.Int32, <>2__current:System.Object, <>4__this:Gallop.PartsSingleModeScenarioVenusCharaLevelText, callback:System.Action
+[umamusume] Gallop.PartsSingleModeScenarioVenusCharaLevelText
+    _nonLevelText:Gallop.TextCommon, _venusTextRoot:UnityEngine.GameObject, _venusLevelText:Gallop.TextCommon, _venusLevelNextTextArray:Gallop.TextCommon[], _maxIconImage:Gallop.ImageCommon, _tat:Gallop.TweenAnimationTimelineComponent, _venusCharaId:System.Int32, _particle:UnityEngine.GameObject
+[umamusume] Gallop.PartsSingleModeScenarioVenusFragmentList.<>c__DisplayClass2_0
+    i:System.Int32
+[umamusume] Gallop.PartsSingleModeScenarioVenusFragmentList
+    _fragmentListItemArray:Gallop.PartsSingleModeScenarioVenusFragmentListItem[]
+[umamusume] Gallop.PartsSingleModeScenarioVenusFragmentListItemModel
+    <FragmentID>k__BackingField:System.Int32
+[umamusume] Gallop.PartsSingleModeScenarioVenusFragmentListItem
+    _fragmentImage:Gallop.ImageCommon, _fragmentEmptyImage:Gallop.ImageCommon
+[umamusume] Gallop.PartsSingleModeScenarioVenusGetSpiritFlashPlayer.<>c
+[umamusume] Gallop.PartsSingleModeScenarioVenusGetSpiritFlashPlayer.<>c__DisplayClass12_0
+    <>4__this:Gallop.PartsSingleModeScenarioVenusGetSpiritFlashPlayer, speed:System.Single, locator:UnityEngine.Transform, callback:System.Action, <>9__1:DG.Tweening.TweenCallback, <>9__4:DG.Tweening.TweenCallback, <>9__2:DG.Tweening.TweenCallback
+[umamusume] Gallop.PartsSingleModeScenarioVenusGetSpiritFlashPlayer.<>c__DisplayClass13_0
+    <>4__this:Gallop.PartsSingleModeScenarioVenusGetSpiritFlashPlayer, callback:System.Action, <>9__3:System.Action
+[umamusume] Gallop.PartsSingleModeScenarioVenusGetSpiritFlashPlayer.<>c__DisplayClass14_0
+    spiritInfoList:System.Collections.Generic.List<Gallop.SingleModeVenusSpiritInfo>, <>4__this:Gallop.PartsSingleModeScenarioVenusGetSpiritFlashPlayer, changeSpritTreeLayerAction:System.Action, callback:System.Action, <>9__3:System.Action, <>9__1:System.Action
+[umamusume] Gallop.PartsSingleModeScenarioVenusGetSpiritFlashPlayer.<>c__DisplayClass16_0
+    callback:System.Action
+[umamusume] Gallop.PartsSingleModeScenarioVenusGetSpiritFlashPlayer.<>c__DisplayClass17_0
+    <>4__this:Gallop.PartsSingleModeScenarioVenusGetSpiritFlashPlayer, callback:System.Action
+[umamusume] Gallop.PartsSingleModeScenarioVenusGetSpiritFlashPlayer
+    _flashRoot:UnityEngine.RectTransform, _textController:Gallop.StoryViewTextControllerSingleMode, _flashPlayer:Gallop.FlashPlayer, _trainingParamChangeUIObject:UnityEngine.GameObject, _spiritInfoList:System.Collections.Generic.List<Gallop.SingleModeVenusSpiritInfo>
+[umamusume] Gallop.PartsSingleModeScenarioVenusGetVenusSpiritFlashPlayer.<>c
+[umamusume] Gallop.PartsSingleModeScenarioVenusGetVenusSpiritFlashPlayer.<>c__DisplayClass21_0
+    <>4__this:Gallop.PartsSingleModeScenarioVenusGetVenusSpiritFlashPlayer, callback:System.Action, <>9__2:System.Action
+[umamusume] Gallop.PartsSingleModeScenarioVenusGetVenusSpiritFlashPlayer.<>c__DisplayClass23_0
+    <>4__this:Gallop.PartsSingleModeScenarioVenusGetVenusSpiritFlashPlayer, callback:System.Action
+[umamusume] Gallop.PartsSingleModeScenarioVenusGetVenusSpiritFlashPlayer.<>c__DisplayClass25_0
+    callback:System.Action
+[umamusume] Gallop.PartsSingleModeScenarioVenusGetVenusSpiritFlashPlayer
+    _flashRoot:UnityEngine.RectTransform, _textController:Gallop.StoryViewTextControllerSingleMode, _flashPlayer:Gallop.FlashPlayer, _trainingParamChangeUIObject:UnityEngine.GameObject, _venusLabelIndex:System.Int32
+[umamusume] Gallop.PartsSingleModeScenarioVenusIconFragment
+    _emptyIconImage:Gallop.ImageCommon, _tat:Gallop.TweenAnimationTimelineComponent
+[umamusume] Gallop.PartsSingleModeScenarioVenusIconSpirit
+    _emptyIconImage:Gallop.ImageCommon, _tat:Gallop.TweenAnimationTimelineComponent
+[umamusume] Gallop.PartsSingleModeScenarioVenusIconVenusSpirit
+    _emptyIconImage:Gallop.ImageCommon, _tat:Gallop.TweenAnimationTimelineComponent
+[umamusume] Gallop.PartsSingleModeScenarioVenusImageNumberModel
+[umamusume] Gallop.PartsSingleModeScenarioVenusMainStablesPanelButtonModel.<>c
+[umamusume] Gallop.PartsSingleModeScenarioVenusMainStablesPanelButtonModel
+[umamusume] Gallop.PartsSingleModeScenarioVenusMainStablesPanelButton
+    _lockMarkImage:Gallop.ImageCommon, _enableGetSpiritBadge:UnityEngine.GameObject
+[umamusume] Gallop.PartsSingleModeScenarioVenusMainViewModel.<>c
+[umamusume] Gallop.PartsSingleModeScenarioVenusMainViewModel.<>c__DisplayClass3_0
+    currentTurn:System.Int32
+[umamusume] Gallop.PartsSingleModeScenarioVenusMainViewModel
+[umamusume] Gallop.PartsSingleModeScenarioVenusMainView.<>c
+[umamusume] Gallop.PartsSingleModeScenarioVenusMainView.<>c__DisplayClass39_0
+    commandId:Gallop.TrainingDefine.TrainingCommandId
+[umamusume] Gallop.PartsSingleModeScenarioVenusMainView
+    _model:Gallop.PartsSingleModeScenarioVenusMainViewModel, _animationRoot:UnityEngine.GameObject, _animationRootCanvasGroup:UnityEngine.CanvasGroup, _spiritFragmentList:Gallop.PartsSingleModeScenarioVenusSpiritFragmentList, _spiritTreeButton:Gallop.ButtonCommon, _spiritTreeAnimationRoot:Gallop.PartsSingleModeMainViewInOutAnimationRoot, _spiritTreeBadge:UnityEngine.GameObject, _activeSpiritEffectButtonRoot:UnityEngine.RectTransform, _activeSpiritEffectButton:Gallop.ButtonCommon, _activeSpiritEffectButtonCanvasGroup:UnityEngine.CanvasGroup, _activeSpiritEffectButtonImage:Gallop.ImageCommon, _activeSpiritEffectTurnTextRoot:UnityEngine.GameObject, _activeSpiritEffectTurnText:Gallop.TextCommon, _defaultPosition:UnityEngine.Vector3, _activeSpiritEffectPath:System.String, _activeSpiritEffectObject:UnityEngine.GameObject
+[umamusume] Gallop.PartsSingleModeScenarioVenusScenarioRaceListItem.<>c
+[umamusume] Gallop.PartsSingleModeScenarioVenusScenarioRaceListItem.<>c__DisplayClass15_0
+    schedule:Gallop.MasterSingleModeVenusSpraceData.SingleModeVenusSpraceData
+[umamusume] Gallop.PartsSingleModeScenarioVenusScenarioRaceListItem.<>c__DisplayClass17_0
+    <>4__this:Gallop.PartsSingleModeScenarioVenusScenarioRaceListItem, onComplete:System.Action, <>9__1:DG.Tweening.Core.DOGetter<UnityEngine.Color>, <>9__2:DG.Tweening.Core.DOSetter<UnityEngine.Color>
+[umamusume] Gallop.PartsSingleModeScenarioVenusScenarioRaceListItem.<>c__DisplayClass18_0
+    <>4__this:Gallop.PartsSingleModeScenarioVenusScenarioRaceListItem, showWinEffect:System.Boolean, defaultMaterial:UnityEngine.Material, onComplete:System.Action
+[umamusume] Gallop.PartsSingleModeScenarioVenusScenarioRaceListItem.<>c__DisplayClass18_1
+    resultEffectTAT:Gallop.TweenAnimationTimelineComponent
+[umamusume] Gallop.PartsSingleModeScenarioVenusScenarioRaceListItem.<>c__DisplayClass19_0
+    onComplete:System.Action
+[umamusume] Gallop.PartsSingleModeScenarioVenusScenarioRaceListItem
+    _baseImage:Gallop.ImageCommon, _titleLabel:Gallop.TextCommon, _nextBadge:UnityEngine.GameObject, _turnInfoLabel:Gallop.TextCommon, reamainTurnInfoRoot:UnityEngine.GameObject, _reaminTurnLabel:Gallop.TextCommon, _openRaceLabel:Gallop.TextCommon, _raceResultImage:Gallop.ImageCommon, _colorSender:Gallop.ColorSender, _schedule:Gallop.MasterSingleModeVenusSpraceData.SingleModeVenusSpraceData, _result:Gallop.SingleModeVenusRaceHistory, _isWin:System.Boolean
+[umamusume] Gallop.PartsSingleModeScenarioVenusSpiritEffectList
+    _spiritEffectListItemArray:Gallop.PartsSingleModeScenarioVenusSpiritEffectListItem[]
+[umamusume] Gallop.PartsSingleModeScenarioVenusSpiritEffectListItemModel
+    _spiritInfo:Gallop.SingleModeVenusSpiritInfo
+[umamusume] Gallop.PartsSingleModeScenarioVenusSpiritEffectListItem.<>c__DisplayClass3_0
+    model:Gallop.PartsSingleModeScenarioVenusSpiritEffectListItemModel
+[umamusume] Gallop.PartsSingleModeScenarioVenusSpiritEffectListItem
+    _spiritImage:Gallop.ImageCommon, _spiritEmptyImage:Gallop.ImageCommon, _button:Gallop.ButtonCommon
+[umamusume] Gallop.PartsSingleModeScenarioVenusSpiritEffectListTitle
+    _titleText:Gallop.TextCommon
+[umamusume] Gallop.PartsSingleModeScenarioVenusSpiritFragmentList.<>c
+[umamusume] Gallop.PartsSingleModeScenarioVenusSpiritFragmentList.<>c__DisplayClass26_0
+    spiritSlotNum:System.Int32
+[umamusume] Gallop.PartsSingleModeScenarioVenusSpiritFragmentList.<>c__DisplayClass33_0
+    spiritSlotNum:System.Int32
+[umamusume] Gallop.PartsSingleModeScenarioVenusSpiritFragmentList.<>c__DisplayClass38_0
+    callback:System.Action
+[umamusume] Gallop.PartsSingleModeScenarioVenusSpiritFragmentList.<>c__DisplayClass39_0
+    callback:System.Action
+[umamusume] Gallop.PartsSingleModeScenarioVenusSpiritFragmentList.<>c__DisplayClass40_0
+    <>4__this:Gallop.PartsSingleModeScenarioVenusSpiritFragmentList, callback:System.Action
+[umamusume] Gallop.PartsSingleModeScenarioVenusSpiritFragmentList.<>c__DisplayClass42_0
+    <>4__this:Gallop.PartsSingleModeScenarioVenusSpiritFragmentList, callback:System.Action
+[umamusume] Gallop.PartsSingleModeScenarioVenusSpiritFragmentList.<>c__DisplayClass43_0
+    <>4__this:Gallop.PartsSingleModeScenarioVenusSpiritFragmentList, callback:System.Action
+[umamusume] Gallop.PartsSingleModeScenarioVenusSpiritFragmentList.<PlayGetFlagmentAsync>d__38
+    <>1__state:System.Int32, <>2__current:System.Object, callback:System.Action, <>4__this:Gallop.PartsSingleModeScenarioVenusSpiritFragmentList, <>8__1:Gallop.PartsSingleModeScenarioVenusSpiritFragmentList.<>c__DisplayClass38_0, <spiritFragmentInfoList>5__2:System.Collections.Generic.List<Gallop.SingleModeVenusSpiritInfo>, <>7__wrap2:System.Collections.Generic.List.Enumerator<Gallop.SingleModeVenusSpiritInfo>
+[umamusume] Gallop.PartsSingleModeScenarioVenusSpiritFragmentList
+    _flashRoot:UnityEngine.RectTransform, _playGetFlagmentDelayFrame:System.Single, _playGetSpiritEndDelayFrame:System.Single, _spiritFragmentListFlashPlayer:Gallop.FlashPlayer, _getSpiritFlashPlayer:Gallop.PartsSingleModeScenarioVenusGetSpiritFlashPlayer, _spiritTreeFlashPlayer:Gallop.PartsSingleModeScenarioVenusSpiritTreeFlashPlayer, _motMcFragmentListRoot00:AnimateToUnity.AnMotion
+[umamusume] Gallop.PartsSingleModeScenarioVenusSpiritHistoryCarouselScroll
+[umamusume] Gallop.PartsSingleModeScenarioVenusSpiritHistoryCarouselScrollItem.ScrollItemData
+    _spiritHistoryInfo:Gallop.SingleModeVenusSpiritHistoryInfo, _onClickSpiritSlot:System.Action<Gallop.SingleModeVenusSpiritInfo>
+[umamusume] Gallop.PartsSingleModeScenarioVenusSpiritHistoryCarouselScrollItem
+    _spiritTree:Gallop.PartsSingleModeScenarioVenusSpiritTree, _scrollItemData:Gallop.PartsSingleModeScenarioVenusSpiritHistoryCarouselScrollItem.ScrollItemData
+[umamusume] Gallop.PartsSingleModeScenarioVenusSpiritTree
+    _spiritSlotArray:Gallop.PartsSingleModeScenarioVenusSpiritTreeSlot[], _spiritInfoArray:Gallop.SingleModeVenusSpiritInfo[], _onClickSpiritSlot:System.Action<Gallop.SingleModeVenusSpiritInfo>
+[umamusume] Gallop.PartsSingleModeScenarioVenusSpiritTreeFlashPlayer.<>c
+[umamusume] Gallop.PartsSingleModeScenarioVenusSpiritTreeFlashPlayer.<>c__DisplayClass17_0
+    <>4__this:Gallop.PartsSingleModeScenarioVenusSpiritTreeFlashPlayer, workScenarioVenus:Gallop.WorkSingleModeScenarioVenus, callback:System.Action, <>9__7:System.Action<Gallop.SingleModeVenusSpiritInfo>, <>9__10:System.Action, <>9__11:System.Action
+[umamusume] Gallop.PartsSingleModeScenarioVenusSpiritTreeFlashPlayer.<>c__DisplayClass18_0
+    <>4__this:Gallop.PartsSingleModeScenarioVenusSpiritTreeFlashPlayer, callback:System.Action
+[umamusume] Gallop.PartsSingleModeScenarioVenusSpiritTreeFlashPlayer.<>c__DisplayClass19_0
+    <>4__this:Gallop.PartsSingleModeScenarioVenusSpiritTreeFlashPlayer, workScenarioVenus:Gallop.WorkSingleModeScenarioVenus, callback:System.Action, <>9__7:System.Action<Gallop.SingleModeVenusSpiritInfo>, <>9__10:System.Action<Gallop.SingleModeVenusSpiritInfo>, <>9__13:System.Action, <>9__14:System.Action
+[umamusume] Gallop.PartsSingleModeScenarioVenusSpiritTreeFlashPlayer.<>c__DisplayClass21_0
+    <>4__this:Gallop.PartsSingleModeScenarioVenusSpiritTreeFlashPlayer, workScenarioVenus:Gallop.WorkSingleModeScenarioVenus, callback:System.Action, <>9__6:System.Action, <>9__9:System.Action<Gallop.SingleModeVenusSpiritInfo>
+[umamusume] Gallop.PartsSingleModeScenarioVenusSpiritTreeFlashPlayer.<>c__DisplayClass22_0
+    <>4__this:Gallop.PartsSingleModeScenarioVenusSpiritTreeFlashPlayer, callback:System.Action
+[umamusume] Gallop.PartsSingleModeScenarioVenusSpiritTreeFlashPlayer.<>c__DisplayClass26_0
+    spiritTreeSlotNum:System.Int32
+[umamusume] Gallop.PartsSingleModeScenarioVenusSpiritTreeFlashPlayer.<>c__DisplayClass34_0
+    callback:System.Action, <>4__this:Gallop.PartsSingleModeScenarioVenusSpiritTreeFlashPlayer
+[umamusume] Gallop.PartsSingleModeScenarioVenusSpiritTreeFlashPlayer
+    _flashRoot:UnityEngine.RectTransform, _flashPlayer:Gallop.FlashPlayer, _getSpiritFlashPlayer:Gallop.PartsSingleModeScenarioVenusGetSpiritFlashPlayer, _getVenusSpiritFlashPlayer:Gallop.PartsSingleModeScenarioVenusGetVenusSpiritFlashPlayer, _spiritEffectDict:System.Collections.Generic.Dictionary<System.Int32,UnityEngine.GameObject>, _motionSpiritTree:AnimateToUnity.AnMotion
+[umamusume] Gallop.PartsSingleModeScenarioVenusSpiritTreeSlot.SpiritIcon
+    _iconImage:Gallop.ImageCommon, _iconVenusSpirit:Gallop.PartsSingleModeScenarioVenusIconVenusSpirit, _iconSpirit:Gallop.PartsSingleModeScenarioVenusIconSpirit, _iconFragment:Gallop.PartsSingleModeScenarioVenusIconFragment
+[umamusume] Gallop.PartsSingleModeScenarioVenusSpiritTreeSlot
+    _spiritTreeSlotNum:System.Int32, _baseImage:Gallop.ImageCommon, _button:Gallop.ButtonCommon, _lineImageArray:Gallop.ImageCommon[], _dashedLineImage:Gallop.ImageCommon, _spiritIcon:Gallop.PartsSingleModeScenarioVenusSpiritTreeSlot.SpiritIcon, _spiritInfoList:System.Collections.Generic.List<Gallop.SingleModeVenusSpiritInfo>, _onClickButton:System.Action<Gallop.SingleModeVenusSpiritInfo>
+[umamusume] Gallop.PartsSingleModeScenarioVenusUseVenusSpiritPerformance.<>c__DisplayClass11_0
+    waitParamChange:System.Boolean, <>4__this:Gallop.PartsSingleModeScenarioVenusUseVenusSpiritPerformance, waitPlayMiniModelMotion:System.Boolean
+[umamusume] Gallop.PartsSingleModeScenarioVenusUseVenusSpiritPerformance.<>c__DisplayClass14_0
+    onComplete:System.Action
+[umamusume] Gallop.PartsSingleModeScenarioVenusUseVenusSpiritPerformance.<>c__DisplayClass15_0
+    onComplete:System.Action
+[umamusume] Gallop.PartsSingleModeScenarioVenusUseVenusSpiritPerformance.<>c__DisplayClass16_0
+    wait:System.Boolean
+[umamusume] Gallop.PartsSingleModeScenarioVenusUseVenusSpiritPerformance.<>c__DisplayClass30_0
+    <>4__this:Gallop.PartsSingleModeScenarioVenusUseVenusSpiritPerformance, callback:System.Action
+[umamusume] Gallop.PartsSingleModeScenarioVenusUseVenusSpiritPerformance.<>c__DisplayClass38_0
+    <>4__this:Gallop.PartsSingleModeScenarioVenusUseVenusSpiritPerformance, callback:System.Action
+[umamusume] Gallop.PartsSingleModeScenarioVenusUseVenusSpiritPerformance.<>c__DisplayClass7_0
+    useItemPerformance:Gallop.PartsSingleModeScenarioVenusUseVenusSpiritPerformance, callback:System.Action
+[umamusume] Gallop.PartsSingleModeScenarioVenusUseVenusSpiritPerformance.<PlayInFrameAnimation>d__13
+    <>1__state:System.Int32, <>2__current:System.Object, <>4__this:Gallop.PartsSingleModeScenarioVenusUseVenusSpiritPerformance
+[umamusume] Gallop.PartsSingleModeScenarioVenusUseVenusSpiritPerformance.<PlayOutWipeAnimation>d__16
+    <>1__state:System.Int32, <>2__current:System.Object, <>4__this:Gallop.PartsSingleModeScenarioVenusUseVenusSpiritPerformance
+[umamusume] Gallop.PartsSingleModeScenarioVenusUseVenusSpiritPerformance.<PlayUseItemPerformanceCoroutine>d__11
+    <>1__state:System.Int32, <>2__current:System.Object, <>4__this:Gallop.PartsSingleModeScenarioVenusUseVenusSpiritPerformance, root:UnityEngine.Transform, hpGauge:Gallop.SingleModeMainViewHpGauge, motivationButton:Gallop.SingleModeMainViewMotivationButton, onCompleteInitializeFlash:System.Action, <>8__1:Gallop.PartsSingleModeScenarioVenusUseVenusSpiritPerformance.<>c__DisplayClass11_0, callback:System.Action, <isVisibleBackButton>5__2:System.Boolean
+[umamusume] Gallop.PartsSingleModeScenarioVenusUseVenusSpiritPerformance
+    _textController:Gallop.StoryViewTextControllerSingleMode, _frameFlash:Gallop.FlashPlayer, _waitInitializeFlashObject:System.Boolean, _miniModelController:Gallop.MiniModelController, _miniModelCamera:UnityEngine.Camera, _miniModelRenderTexture:UnityEngine.RenderTexture, _miniModelRawImage:Gallop.RawImageCommon, _miniModelCanvas:UnityEngine.Canvas, _miniModelCanvasGroup:UnityEngine.CanvasGroup, _trainingParamChangeUIObject:UnityEngine.GameObject
+[umamusume] Gallop.PartsSingleModeScenarioVenusVenusEffectIcon
+    _button:Gallop.ButtonCommon, _badgeText:Gallop.TextCommon, _effect:UnityEngine.GameObject
+[umamusume] Gallop.PartsSingleModeScenarioVenusVenusInfoModel.<>c__DisplayClass19_0
+    <>4__this:Gallop.PartsSingleModeScenarioVenusVenusInfoModel, currentTurn:System.Int32
+[umamusume] Gallop.PartsSingleModeScenarioVenusVenusInfoModel.<>c__DisplayClass25_0
+    <>4__this:Gallop.PartsSingleModeScenarioVenusVenusInfoModel, currentTurn:System.Int32
+[umamusume] Gallop.PartsSingleModeScenarioVenusVenusInfoModel.<>c__DisplayClass3_0
+    venusCharaId:System.Int32
+[umamusume] Gallop.PartsSingleModeScenarioVenusVenusInfoModel.<>c__DisplayClass3_1
+    workVenusInfo:Gallop.SingleModeVenusCharaInfo
+[umamusume] Gallop.PartsSingleModeScenarioVenusVenusInfoModel
+    _charaId:System.Int32, _thisLevelMaster:Gallop.MasterSingleModeVenusCrystalGroup.SingleModeVenusCrystalGroup, _nextLevelMaster:Gallop.MasterSingleModeVenusCrystalGroup.SingleModeVenusCrystalGroup, <IsLevelMax>k__BackingField:System.Boolean
+[umamusume] Gallop.PartsSingleModeScenarioVenusVenusInfo.<>c
+[umamusume] Gallop.PartsSingleModeScenarioVenusVenusInfo.<>c__DisplayClass24_0
+    <>4__this:Gallop.PartsSingleModeScenarioVenusVenusInfo, model:Gallop.PartsSingleModeScenarioVenusVenusInfoModel
+[umamusume] Gallop.PartsSingleModeScenarioVenusVenusInfo
+    _bgImage:Gallop.RawImageCommon, _levelText:Gallop.TextCommon, _levelMaxObject:UnityEngine.GameObject, _infoButton:Gallop.ButtonCommon, _effectText:Gallop.TextCommon, _spiritBg:Gallop.RawImageCommon, _spiritRoot:UnityEngine.Transform, _spiritEffect:Gallop.ImageCommon, _iconVenusSpirit:Gallop.PartsSingleModeScenarioVenusIconVenusSpirit, _iconVenusSpiritImage:Gallop.ImageCommon, _spiritTitleText:Gallop.TextCommon, _spiritEffectTurnImage:Gallop.ImageCommon, _spiritEffectTurnText:Gallop.TextCommon, _spiritEffectDescText:Gallop.TextCommon, _spiritActiveTextRoot:UnityEngine.Transform, _spiritEnableAcquireTextRoot:UnityEngine.Transform, _spiritNotActiveMaskObject:UnityEngine.GameObject, _spiritActiveEffect:UnityEngine.GameObject, _spiritActiveText:UnityEngine.GameObject, _spiritEnableAcquireText:UnityEngine.GameObject, _glowEffectTweener:DG.Tweening.Tweener, _resourceHash:Gallop.ResourceManager.ResourceHash
+[umamusume] Gallop.PartsSingleModeScenarioVenusVenusLevelListItemModel.<>c
+[umamusume] Gallop.PartsSingleModeScenarioVenusVenusLevelListItemModel
+    _master:Gallop.MasterSingleModeVenusCrystalGroup.SingleModeVenusCrystalGroup, <IsActive>k__BackingField:System.Boolean, <IsMax>k__BackingField:System.Boolean
+[umamusume] Gallop.PartsSingleModeScenarioVenusVenusLevelListItem.<>c
+[umamusume] Gallop.PartsSingleModeScenarioVenusVenusLevelListItem
+    _activeBadge:UnityEngine.GameObject, _NotActiveObject:UnityEngine.GameObject, _levelText:Gallop.TextCommon, _levelMaxObject:UnityEngine.GameObject, _effectText:Gallop.TextCommon
+[umamusume] Gallop.SingleModeScenarioVenusSpiritCutin.<>c
+[umamusume] Gallop.SingleModeScenarioVenusSpiritCutin.<>c__DisplayClass10_0
+    <>4__this:Gallop.SingleModeScenarioVenusSpiritCutin, onCompleteFadeOut:System.Action, onComplete:System.Action
+[umamusume] Gallop.SingleModeScenarioVenusSpiritCutin.<>c__DisplayClass9_0
+    <>4__this:Gallop.SingleModeScenarioVenusSpiritCutin, onCompleteFadeOut:System.Action, onComplete:System.Action
+[umamusume] Gallop.SingleModeScenarioVenusSpiritCutin
+    _cutinParent:Gallop.SingleModeScenarioVenusVenusSpiritUseUI, _venus3DCutinController:Gallop.SingleModeVenus3DCutinController, _flashTriggerSpirit:Gallop.FlashActionPlayer, _venusId:System.Int32
+[umamusume] Gallop.SingleModeScenarioVenusVenusSpiritUseUI.<>c__DisplayClass26_0
+    onComplete:System.Action
+[umamusume] Gallop.SingleModeScenarioVenusVenusSpiritUseUI
+    _bgImage:Gallop.RawImageCommon, _image3D:Gallop.RawImageCommon, _contentsRoot:UnityEngine.RectTransform, _bgParticleRoot:UnityEngine.Transform, _spiritGetTextFlashRoot:UnityEngine.Transform, _fadeImage:Gallop.ImageCommon, _acquireParticleRoot:UnityEngine.Transform, _glitterRoot:UnityEngine.Transform, _spiritGetTextFlash:Gallop.FlashPlayer, _cutinController:Gallop.SingleModeVenus3DCutinController, _venusId:System.Int32
+[umamusume] Gallop.SingleModeVenus3DCutinController.<>c__DisplayClass21_0
+    <>4__this:Gallop.SingleModeVenus3DCutinController, onEndAction:System.Action
+[umamusume] Gallop.SingleModeVenus3DCutinController.<SetupCutin>d__21
+    <>1__state:System.Int32, <>2__current:System.Object, <>4__this:Gallop.SingleModeVenus3DCutinController, onEndAction:System.Action, charaId:System.Int32, cardId:System.Int32, dressId:System.Int32, onCompleteSetup:System.Action
+[umamusume] Gallop.SingleModeVenus3DCutinController
+    _imageEffectParam:Gallop.GallopCharacterImageEffectParameter, _isInitialized:System.Boolean, _timelinePath:System.String, _needUpdate:System.Boolean, _cutinCameraObject:UnityEngine.GameObject, _cutinRenderTexture:UnityEngine.RenderTexture, _cutinCamera:UnityEngine.Camera, _cutinModelObject:UnityEngine.GameObject, _cutinModelController:Gallop.CutInModelController, _cutinParentObject:UnityEngine.GameObject, _skillCutInHelper:Gallop.RaceSkillCutInHelper
+[umamusume] Gallop.SingleModeMainTrainingCuttMemberInfoCreatorScenarioVenus
+[umamusume] Gallop.TrainingBackupDataScenarioVenus.<>c__DisplayClass3_0
+    turnInfo:Gallop.WorkSingleModeData.TurnInfo
+[umamusume] Gallop.TrainingBackupDataScenarioVenus
+    <VenusId>k__BackingField:System.Int32
+[umamusume] Gallop.SingleModeMainViewHeaderScenarioVenusModel
+[umamusume] Gallop.SingleModeMainViewScenarioVenusController.AlertDialogTypeVenus
+    value__:System.Int32
+[umamusume] Gallop.SingleModeMainViewScenarioVenusController.<>c
+[umamusume] Gallop.SingleModeMainViewScenarioVenusController.<ShowVenusSpiritAcquired>d__10
+    <>1__state:System.Int32, <>2__current:System.Object
+[umamusume] Gallop.SingleModeMainViewScenarioVenusController
+[umamusume] Gallop.SingleModeMainViewTrainingFooterItemA2UScenarioVenus.<>c__DisplayClass6_0
+    turnInfo:Gallop.WorkSingleModeData.TurnInfo, <>4__this:Gallop.SingleModeMainViewTrainingFooterItemA2UScenarioVenus
+[umamusume] Gallop.SingleModeMainViewTrainingFooterItemA2UScenarioVenus
+    _guideBadgeFlashPlayer:Gallop.FlashPlayer, _lastPlayInTurn:System.Int32
+[umamusume] Gallop.SingleModeScenarioVenusDefine.SingleModeScenarioVenusSpiritEffectParameterUpType
+    value__:System.Int32
+[umamusume] Gallop.SingleModeScenarioVenusDefine.SpiritEffectType
+    value__:System.Int32
+[umamusume] Gallop.SingleModeScenarioVenusDefine
+[umamusume] Gallop.SingleModeScenarioVenusLiveCoordinator.<>c
+[umamusume] Gallop.SingleModeScenarioVenusLiveCoordinator
+[umamusume] Gallop.SingleModeScenarioVenusMainTrainingMassageService.<>c
+[umamusume] Gallop.SingleModeScenarioVenusMainTrainingMassageService
+[umamusume] Gallop.SingleModeMainCharaScenarioVenusController
+[umamusume] Gallop.SingleModeScenarioVenusMainViewStablesPanelModel
+[umamusume] Gallop.SingleModeScenarioVenusMainView3DCharaParam
+    ShadowDistance:System.Int32
+[umamusume] Gallop.SingleModeScenarioVenusScenarioRacePaddockView
+[umamusume] Gallop.SingleModeScenarioVenusScenarioRacePaddockViewController.<>c
+[umamusume] Gallop.SingleModeScenarioVenusScenarioRacePaddockViewController.<>c__DisplayClass4_0
+    <>4__this:Gallop.SingleModeScenarioVenusScenarioRacePaddockViewController, runningStyle:Gallop.RaceDefine.RunningStyle, playerHorse:Gallop.HorseData
+[umamusume] Gallop.SingleModeScenarioVenusScenarioRacePaddockViewController.<>c__DisplayClass8_0
+    isComplete:System.Boolean
+[umamusume] Gallop.SingleModeScenarioVenusScenarioRacePaddockViewController.<GoToRaceAsyncVerSkip>d__8
+    <>1__state:System.Int32, <>2__current:System.Object, <>4__this:Gallop.SingleModeScenarioVenusScenarioRacePaddockViewController, <>8__1:Gallop.SingleModeScenarioVenusScenarioRacePaddockViewController.<>c__DisplayClass8_0
+[umamusume] Gallop.SingleModeScenarioVenusScenarioRacePaddockViewController.<InitializeView>d__0
+    <>1__state:System.Int32, <>2__current:System.Object, <>4__this:Gallop.SingleModeScenarioVenusScenarioRacePaddockViewController
+[umamusume] Gallop.SingleModeScenarioVenusScenarioRacePaddockViewController.<PlayInView>d__1
+    <>1__state:System.Int32, <>2__current:System.Object, <>4__this:Gallop.SingleModeScenarioVenusScenarioRacePaddockViewController
+[umamusume] Gallop.SingleModeScenarioVenusScenarioRacePaddockViewController
+[umamusume] Gallop.SingleModeScenarioVenusUtils.<>c
+[umamusume] Gallop.SingleModeScenarioVenusUtils.<>c__DisplayClass21_0
+    currentTurn:System.Int32
+[umamusume] Gallop.SingleModeScenarioVenusUtils.<>c__DisplayClass4_0
+    list:System.Collections.Generic.List<System.String>
+[umamusume] Gallop.SingleModeScenarioVenusUtils.<>c__DisplayClass5_0
+    list:System.Collections.Generic.List<System.String>
+[umamusume] Gallop.SingleModeScenarioVenusUtils.<>c__DisplayClass7_0
+    currentTurn:System.Int32, effectType:Gallop.SingleModeScenarioVenusDefine.SpiritEffectType
+[umamusume] Gallop.SingleModeScenarioVenusUtils.<>c__DisplayClass9_0
+    spiritInfo:Gallop.SingleModeVenusSpiritInfo, venusLevel:System.Int32
+[umamusume] Gallop.SingleModeScenarioVenusUtils
+[umamusume] Gallop.SingleModeScenarioVenusScenarioRaceTop3DCharaParam
+[umamusume] Gallop.SingleModeScenarioVenusScenarioRaceTop3DModel
+    _topChara:Gallop.SingleModeScenarioVenusScenarioRaceTopChara
+[umamusume] Gallop.SingleModeScenarioVenusScenarioRaceTop3DController
+    _raceTop3DModel:Gallop.SingleModeScenarioVenusScenarioRaceTop3DModel
+[umamusume] Gallop.SingleModeScenarioVenusScenarioRaceTop3DView
+[umamusume] Gallop.SingleModeScenarioVenusScenarioRaceTopChara
+    <ModelData>k__BackingField:Gallop.SingleModeScenarioContentsCharaInfo, <VenusModelData>k__BackingField:Gallop.SingleModeScenarioContentsCharaInfo
+[umamusume] Gallop.DialogSingleModeScenarioVenusScenarioRaceEntry.<>c
+[umamusume] Gallop.DialogSingleModeScenarioVenusScenarioRaceEntry
+    _courseImage:Gallop.RawImageCommon, _raceLogoImage:Gallop.RawImageCommon, _courseText:Gallop.TextCommon, _entryNumText:Gallop.TextCommon, _openDateText:Gallop.TextCommon, _conditions:Gallop.PartsEnvironmentConditions, _gradeIcon:Gallop.ImageCommon, _cardIcon:Gallop.RawImageCommon, _charaName:Gallop.TextCommon, _baseSpeedResultIcon:Gallop.ImageCommon, _baseStaminaResultIcon:Gallop.ImageCommon, _basePowResultIcon:Gallop.ImageCommon, _baseGutsResultIcon:Gallop.ImageCommon, _baseWizResultIcon:Gallop.ImageCommon, _tazunaBalloon:Gallop.TazunaMessageBalloon, _raceCourseDetailButton:Gallop.PartsRaceCourseDetailButton, _program:Gallop.MasterSingleModeProgram.SingleModeProgram, _raceInstance:Gallop.MasterRaceInstance.RaceInstance
+[umamusume] Gallop.PartsSingleModeScenarioVenusScenarioRaceTopCharaMessage
+    _tweenTimeline:Gallop.TweenAnimationTimelineComponent, _isOpen:System.Boolean
+[umamusume] Gallop.SingleModeScenarioVenusScenarioRaceTopView
+    <RaceButton>k__BackingField:Gallop.ButtonCommon, <RaceButtonTitle>k__BackingField:Gallop.ImageCommon, <SkillButton>k__BackingField:Gallop.ButtonCommon, <RaceTitle>k__BackingField:Gallop.RawImageCommon, <TrainingStatus>k__BackingField:Gallop.SingleModeMainViewTrainingStatus, <SKillPointPanel>k__BackingField:Gallop.SingleModeMainViewSkillPointPanel, <CharaGradeFrame>k__BackingField:Gallop.ImageCommon, <CharaGradeNameGradient>k__BackingField:Gallop.GradientCommon, <CharaGradeName>k__BackingField:Gallop.TextCommon, <CharaGradeInfoButton>k__BackingField:Gallop.ButtonCommon, <DetailButton>k__BackingField:Gallop.ButtonCommon, <CharaMessage>k__BackingField:Gallop.PartsSingleModeScenarioVenusScenarioRaceTopCharaMessage, <Top3DContentsView>k__BackingField:Gallop.SingleModeScenarioVenusScenarioRaceTop3DView
+[umamusume] Gallop.SingleModeScenarioVenusScenarioRaceTopViewController.<>c
+[umamusume] Gallop.SingleModeScenarioVenusScenarioRaceTopViewController.<>c__DisplayClass14_0
+    workChara:Gallop.WorkSingleModeCharaData
+[umamusume] Gallop.SingleModeScenarioVenusScenarioRaceTopViewController.<EndView>d__11
+    <>1__state:System.Int32, <>2__current:System.Object
+[umamusume] Gallop.SingleModeScenarioVenusScenarioRaceTopViewController.<InitializeView>d__7
+    <>1__state:System.Int32, <>2__current:System.Object, <>4__this:Gallop.SingleModeScenarioVenusScenarioRaceTopViewController
+[umamusume] Gallop.SingleModeScenarioVenusScenarioRaceTopViewController.<PlayInView>d__8
+    <>1__state:System.Int32, <>2__current:System.Object, <>4__this:Gallop.SingleModeScenarioVenusScenarioRaceTopViewController
+[umamusume] Gallop.SingleModeScenarioVenusScenarioRaceTopViewController
+    _modelController:Gallop.SingleModeScenarioVenusScenarioRaceTop3DController, _chara:Gallop.SingleModeScenarioVenusScenarioRaceTopChara, _targetRaceButtonEffect:Gallop.PartsSingleModeRaceButtonEffect
+[umamusume] Gallop.SingleModeVenusAPI.<>c__DisplayClass10_0
+    onSuccess:System.Action<Gallop.SingleModeFactorLotteryCommon>
+[umamusume] Gallop.SingleModeVenusAPI.<>c__DisplayClass11_0
+    onSuccess:System.Action<Gallop.SingleModeFactorLotteryCommon>
+[umamusume] Gallop.SingleModeVenusAPI.<>c__DisplayClass12_0
+    onSuccess:System.Action
+[umamusume] Gallop.SingleModeVenusAPI.<>c__DisplayClass13_0
+    onSuccess:System.Action<Gallop.SingleModeFactorOrderLoadCommon>
+[umamusume] Gallop.SingleModeVenusAPI.<>c__DisplayClass14_0
+    onSuccess:System.Action
+[umamusume] Gallop.SingleModeVenusAPI.<>c__DisplayClass15_0
+    onSuccess:System.Action<System.String>
+[umamusume] Gallop.SingleModeVenusAPI.<>c__DisplayClass16_0
+    <>4__this:Gallop.SingleModeVenusAPI, onSuccess:System.Action
+[umamusume] Gallop.SingleModeVenusAPI.<>c__DisplayClass17_0
+    onSuccess:System.Action
+[umamusume] Gallop.SingleModeVenusAPI.<>c__DisplayClass18_0
+    onSuccess:System.Action
+[umamusume] Gallop.SingleModeVenusAPI.<>c__DisplayClass19_0
+    onSuccess:System.Action<Gallop.SingleModeReservedRaceInfo>
+[umamusume] Gallop.SingleModeVenusAPI.<>c__DisplayClass20_0
+    onSuccess:System.Action
+[umamusume] Gallop.SingleModeVenusAPI.<>c__DisplayClass21_0
+    onSuccess:System.Action
+[umamusume] Gallop.SingleModeVenusAPI.<>c__DisplayClass22_0
+    onSuccess:System.Action
+[umamusume] Gallop.SingleModeVenusAPI.<>c__DisplayClass23_0
+    onSuccess:System.Action<Gallop.RaceHorseData[]>
+[umamusume] Gallop.SingleModeVenusAPI.<>c__DisplayClass24_0
+    onSuccess:System.Action, onError:System.Action
+[umamusume] Gallop.SingleModeVenusAPI.<>c__DisplayClass25_0
+    onSuccess:System.Action<Gallop.EventChoiceReward[]>
+[umamusume] Gallop.SingleModeVenusAPI.<>c__DisplayClass26_0
+    onSuccess:System.Action
+[umamusume] Gallop.SingleModeVenusAPI.<>c__DisplayClass27_0
+    onSuccess:System.Action
+[umamusume] Gallop.SingleModeVenusAPI.<>c__DisplayClass28_0
+    onSuccess:System.Action
+[umamusume] Gallop.SingleModeVenusAPI.<>c__DisplayClass29_0
+    onSuccess:System.Action
+[umamusume] Gallop.SingleModeVenusAPI.<>c__DisplayClass30_0
+    onSuccess:System.Action
+[umamusume] Gallop.SingleModeVenusAPI.<>c__DisplayClass31_0
+    onSuccess:System.Action
+[umamusume] Gallop.SingleModeVenusAPI.<>c__DisplayClass32_0
+    onSuccess:System.Action
+[umamusume] Gallop.SingleModeVenusAPI.<>c__DisplayClass33_0
+    onSuccess:System.Action<Gallop.SingleModeVenusVenusSpiritHistoryResponse>
+[umamusume] Gallop.SingleModeVenusAPI.<>c__DisplayClass4_0
+    onSuccess:System.Action<Gallop.SingleModeStartCommon>
+[umamusume] Gallop.SingleModeVenusAPI.<>c__DisplayClass5_0
+    onSuccess:System.Action<Gallop.SingleModeLoadCommon>
+[umamusume] Gallop.SingleModeVenusAPI.<>c__DisplayClass6_0
+    onSuccess:System.Action<Gallop.SingleModeCommandResult,System.Int32>
+[umamusume] Gallop.SingleModeVenusAPI.<>c__DisplayClass7_0
+    onSuccess:System.Action<Gallop.SingleModeSelectIndexInfo[]>
+[umamusume] Gallop.SingleModeVenusAPI.<>c__DisplayClass8_0
+    onSuccess:System.Action<Gallop.SingleModeFinishCommon>
+[umamusume] Gallop.SingleModeVenusAPI.<>c__DisplayClass9_0
+    onSuccess:System.Action<Gallop.SingleModeFactorSelectCommon,Gallop.SingleModeFactorOrderCommon>
+[umamusume] Gallop.SingleModeVenusAPI.<SendSpiritHistoryAsync>d__33
+    <>1__state:System.Int32, <>2__current:System.Object, onSuccess:System.Action<Gallop.SingleModeVenusVenusSpiritHistoryResponse>
+[umamusume] Gallop.SingleModeVenusAPI.<SendVenusRaceStartAsync>d__29
+    <>1__state:System.Int32, <>2__current:System.Object, onSuccess:System.Action, isShort:System.Boolean
+[umamusume] Gallop.SingleModeVenusAPI
+[umamusume] Gallop.DialogSingleModeAutoPlayVenusProfile
+    _image:Gallop.RawImageCommon, _message:Gallop.TextCommon
+[umamusume] Gallop.PartsSingleModeAutoPlayVenusProfileFadeImage
+    _alphaAlignmentValue:System.Single, _fadeCanvasGroup:UnityEngine.CanvasGroup, _canvasRenderer:UnityEngine.CanvasRenderer
+[umamusume.Http] Gallop.SingleModeVenusChangeRunningStyleRequest
+    single_mode_change_running_style_request_common:Gallop.SingleModeChangeRunningStyleRequestCommon
+[umamusume.Http] Gallop.SingleModeVenusChangeRunningStyleResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusChangeRunningStyleResponse
+    data:Gallop.SingleModeVenusChangeRunningStyleResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusChangeRunningStyleTask
+    postData:System.Byte[], onSuccess:System.Action<Gallop.SingleModeVenusChangeRunningStyleResponse>, onError:System.Action<Cute.Http.ErrorType,System.Int32,Gallop.SingleModeVenusChangeRunningStyleResponse>, headers:System.Collections.Generic.Dictionary<System.String,System.String>, request:Cute.Http.IWebRequest
+[umamusume.Http] Gallop.SingleModeVenusChangeShortCutRequest
+    single_mode_change_short_cut_request_common:Gallop.SingleModeChangeShortCutRequestCommon
+[umamusume.Http] Gallop.SingleModeVenusChangeShortCutResponse.CommonResponse
+    chara_info:Gallop.SingleModeChara, unchecked_event_array:Gallop.SingleModeEventInfo[], venus_data_set:Gallop.SingleModeVenusDataSet
+[umamusume.Http] Gallop.SingleModeVenusChangeShortCutResponse
+    data:Gallop.SingleModeVenusChangeShortCutResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusChangeShortCutTask
+    postData:System.Byte[], onSuccess:System.Action<Gallop.SingleModeVenusChangeShortCutResponse>, onError:System.Action<Cute.Http.ErrorType,System.Int32,Gallop.SingleModeVenusChangeShortCutResponse>, headers:System.Collections.Generic.Dictionary<System.String,System.String>, request:Cute.Http.IWebRequest
+[umamusume.Http] Gallop.SingleModeVenusCheckEventRequest
+    single_mode_check_event_request_common:Gallop.SingleModeCheckEventRequestCommon
+[umamusume.Http] Gallop.SingleModeVenusCheckEventResponse.CommonResponse
+    chara_info:Gallop.SingleModeChara, gain_parameter_info:Gallop.SingleModeGainParameterInfo, not_up_parameter_info:Gallop.NotUpParameterInfo, not_down_parameter_info:Gallop.NotDownParameterInfo, gain_partner_support_effect_array:Gallop.GainPartnerSupportEffect[], home_info:Gallop.SingleModeHomeInfo, unchecked_event_array:Gallop.SingleModeEventInfo[], event_effected_factor_array:Gallop.SuccessionEffectedFactor[], race_condition_array:Gallop.SingleModeRaceCondition[], race_start_info:Gallop.SingleRaceStartInfo, race_running_style:System.Int32, venus_data_set:Gallop.SingleModeVenusDataSet, select_index:System.Int32, select_index_info_array:Gallop.SingleModeSelectIndexInfo[]
+[umamusume.Http] Gallop.SingleModeVenusCheckEventResponse
+    data:Gallop.SingleModeVenusCheckEventResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusCheckEventTask
+    postData:System.Byte[], onSuccess:System.Action<Gallop.SingleModeVenusCheckEventResponse>, onError:System.Action<Cute.Http.ErrorType,System.Int32,Gallop.SingleModeVenusCheckEventResponse>, headers:System.Collections.Generic.Dictionary<System.String,System.String>, request:Cute.Http.IWebRequest
+[umamusume.Http] Gallop.SingleModeVenusContinueRequest
+    single_mode_continue_request_common:Gallop.SingleModeContinueRequestCommon
+[umamusume.Http] Gallop.SingleModeVenusContinueResponse.CommonResponse
+    chara_info:Gallop.SingleModeChara, home_info:Gallop.SingleModeHomeInfo, race_start_info:Gallop.SingleRaceStartInfo, unchecked_event_array:Gallop.SingleModeEventInfo[], user_item:Gallop.UserItem, venus_data_set:Gallop.SingleModeVenusDataSet
+[umamusume.Http] Gallop.SingleModeVenusContinueResponse
+    data:Gallop.SingleModeVenusContinueResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusContinueTask
+    postData:System.Byte[], onSuccess:System.Action<Gallop.SingleModeVenusContinueResponse>, onError:System.Action<Cute.Http.ErrorType,System.Int32,Gallop.SingleModeVenusContinueResponse>, headers:System.Collections.Generic.Dictionary<System.String,System.String>, request:Cute.Http.IWebRequest
+[umamusume.Http] Gallop.SingleModeVenusExecCommandRequest
+    single_mode_exec_command_request_common:Gallop.SingleModeExecCommandRequestCommon
+[umamusume.Http] Gallop.SingleModeVenusExecCommandResponse.CommonResponse
+    chara_info:Gallop.SingleModeChara, race_condition_array:Gallop.SingleModeRaceCondition[], gain_parameter_info:Gallop.SingleModeGainParameterInfo, not_up_parameter_info:Gallop.NotUpParameterInfo, not_down_parameter_info:Gallop.NotDownParameterInfo, gain_partner_support_effect_array:Gallop.GainPartnerSupportEffect[], home_info:Gallop.SingleModeHomeInfo, command_result:Gallop.SingleModeCommandResult, unchecked_event_array:Gallop.SingleModeEventInfo[], venus_data_set:Gallop.SingleModeVenusDataSet
+[umamusume.Http] Gallop.SingleModeVenusExecCommandResponse
+    data:Gallop.SingleModeVenusExecCommandResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusExecCommandTask
+    postData:System.Byte[], onSuccess:System.Action<Gallop.SingleModeVenusExecCommandResponse>, onError:System.Action<Cute.Http.ErrorType,System.Int32,Gallop.SingleModeVenusExecCommandResponse>, headers:System.Collections.Generic.Dictionary<System.String,System.String>, request:Cute.Http.IWebRequest
+[umamusume.Http] Gallop.SingleModeVenusFactorLotteryRequest
+    single_mode_factor_lottery_request_common:Gallop.SingleModeFactorLotteryRequestCommon
+[umamusume.Http] Gallop.SingleModeVenusFactorLotteryResponse.CommonResponse
+    single_mode_factor_lottery_common:Gallop.SingleModeFactorLotteryCommon
+[umamusume.Http] Gallop.SingleModeVenusFactorLotteryResponse
+    data:Gallop.SingleModeVenusFactorLotteryResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusFactorLotteryTask
+    postData:System.Byte[], onSuccess:System.Action<Gallop.SingleModeVenusFactorLotteryResponse>, onError:System.Action<Cute.Http.ErrorType,System.Int32,Gallop.SingleModeVenusFactorLotteryResponse>, headers:System.Collections.Generic.Dictionary<System.String,System.String>, request:Cute.Http.IWebRequest
+[umamusume.Http] Gallop.SingleModeVenusFactorOrderLoadRequest
+[umamusume.Http] Gallop.SingleModeVenusFactorOrderLoadResponse.CommonResponse
+    single_mode_factor_order_load_common:Gallop.SingleModeFactorOrderLoadCommon
+[umamusume.Http] Gallop.SingleModeVenusFactorOrderLoadResponse
+    data:Gallop.SingleModeVenusFactorOrderLoadResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusFactorOrderLoadTask
+    postData:System.Byte[], onSuccess:System.Action<Gallop.SingleModeVenusFactorOrderLoadResponse>, onError:System.Action<Cute.Http.ErrorType,System.Int32,Gallop.SingleModeVenusFactorOrderLoadResponse>, headers:System.Collections.Generic.Dictionary<System.String,System.String>, request:Cute.Http.IWebRequest
+[umamusume.Http] Gallop.SingleModeVenusFactorReloadRequest
+    single_mode_factor_reload_request_common:Gallop.SingleModeFactorReloadRequestCommon
+[umamusume.Http] Gallop.SingleModeVenusFactorReloadResponse.CommonResponse
+    single_mode_factor_lottery_common:Gallop.SingleModeFactorLotteryCommon
+[umamusume.Http] Gallop.SingleModeVenusFactorReloadResponse
+    data:Gallop.SingleModeVenusFactorReloadResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusFactorReloadTask
+    postData:System.Byte[], onSuccess:System.Action<Gallop.SingleModeVenusFactorReloadResponse>, onError:System.Action<Cute.Http.ErrorType,System.Int32,Gallop.SingleModeVenusFactorReloadResponse>, headers:System.Collections.Generic.Dictionary<System.String,System.String>, request:Cute.Http.IWebRequest
+[umamusume.Http] Gallop.SingleModeVenusFactorRelotteryEndRequest
+[umamusume.Http] Gallop.SingleModeVenusFactorRelotteryEndResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusFactorRelotteryEndResponse
+    data:Gallop.SingleModeVenusFactorRelotteryEndResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusFactorRelotteryEndTask
+    postData:System.Byte[], onSuccess:System.Action<Gallop.SingleModeVenusFactorRelotteryEndResponse>, onError:System.Action<Cute.Http.ErrorType,System.Int32,Gallop.SingleModeVenusFactorRelotteryEndResponse>, headers:System.Collections.Generic.Dictionary<System.String,System.String>, request:Cute.Http.IWebRequest
+[umamusume.Http] Gallop.SingleModeVenusFactorSelectRequest
+    single_mode_factor_select_request_common:Gallop.SingleModeFactorSelectRequestCommon
+[umamusume.Http] Gallop.SingleModeVenusFactorSelectResponse.CommonResponse
+    single_mode_factor_select_common:Gallop.SingleModeFactorSelectCommon, single_mode_factor_order_common:Gallop.SingleModeFactorOrderCommon
+[umamusume.Http] Gallop.SingleModeVenusFactorSelectResponse
+    data:Gallop.SingleModeVenusFactorSelectResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusFactorSelectTask
+    postData:System.Byte[], onSuccess:System.Action<Gallop.SingleModeVenusFactorSelectResponse>, onError:System.Action<Cute.Http.ErrorType,System.Int32,Gallop.SingleModeVenusFactorSelectResponse>, headers:System.Collections.Generic.Dictionary<System.String,System.String>, request:Cute.Http.IWebRequest
+[umamusume.Http] Gallop.SingleModeVenusFinishRequest
+    single_mode_finish_request_common:Gallop.SingleModeFinishRequestCommon
+[umamusume.Http] Gallop.SingleModeVenusFinishResponse.CommonResponse
+    single_mode_finish_common:Gallop.SingleModeFinishCommon
+[umamusume.Http] Gallop.SingleModeVenusFinishResponse
+    data:Gallop.SingleModeVenusFinishResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusFinishTask
+    postData:System.Byte[], onSuccess:System.Action<Gallop.SingleModeVenusFinishResponse>, onError:System.Action<Cute.Http.ErrorType,System.Int32,Gallop.SingleModeVenusFinishResponse>, headers:System.Collections.Generic.Dictionary<System.String,System.String>, request:Cute.Http.IWebRequest
+[umamusume.Http] Gallop.SingleModeVenusFinishClawCraneRequest
+    single_mode_finish_claw_crane_request_common:Gallop.SingleModeFinishClawCraneRequestCommon
+[umamusume.Http] Gallop.SingleModeVenusFinishClawCraneResponse.CommonResponse
+    chara_info:Gallop.SingleModeChara, unchecked_event_array:Gallop.SingleModeEventInfo[], venus_data_set:Gallop.SingleModeVenusDataSet, result_state:System.Int32, is_new_plushie_contained:System.Boolean
+[umamusume.Http] Gallop.SingleModeVenusFinishClawCraneResponse
+    data:Gallop.SingleModeVenusFinishClawCraneResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusFinishClawCraneTask
+    postData:System.Byte[], onSuccess:System.Action<Gallop.SingleModeVenusFinishClawCraneResponse>, onError:System.Action<Cute.Http.ErrorType,System.Int32,Gallop.SingleModeVenusFinishClawCraneResponse>, headers:System.Collections.Generic.Dictionary<System.String,System.String>, request:Cute.Http.IWebRequest
+[umamusume.Http] Gallop.SingleModeVenusGainSkillsRequest
+    single_mode_gain_skills_request_common:Gallop.SingleModeGainSkillsRequestCommon
+[umamusume.Http] Gallop.SingleModeVenusGainSkillsResponse.CommonResponse
+    chara_info:Gallop.SingleModeChara, home_info:Gallop.SingleModeHomeInfo, venus_data_set:Gallop.SingleModeVenusDataSet
+[umamusume.Http] Gallop.SingleModeVenusGainSkillsResponse
+    data:Gallop.SingleModeVenusGainSkillsResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusGainSkillsTask
+    postData:System.Byte[], onSuccess:System.Action<Gallop.SingleModeVenusGainSkillsResponse>, onError:System.Action<Cute.Http.ErrorType,System.Int32,Gallop.SingleModeVenusGainSkillsResponse>, headers:System.Collections.Generic.Dictionary<System.String,System.String>, request:Cute.Http.IWebRequest
+[umamusume.Http] Gallop.SingleModeVenusGetChoiceRewardRequest
+    event_id:System.Int32
+[umamusume.Http] Gallop.SingleModeVenusGetChoiceRewardResponse.CommonResponse
+    choice_reward_array:Gallop.EventChoiceReward[]
+[umamusume.Http] Gallop.SingleModeVenusGetChoiceRewardResponse
+    data:Gallop.SingleModeVenusGetChoiceRewardResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusGetChoiceRewardTask
+    postData:System.Byte[], onSuccess:System.Action<Gallop.SingleModeVenusGetChoiceRewardResponse>, onError:System.Action<Cute.Http.ErrorType,System.Int32,Gallop.SingleModeVenusGetChoiceRewardResponse>, headers:System.Collections.Generic.Dictionary<System.String,System.String>, request:Cute.Http.IWebRequest
+[umamusume.Http] Gallop.SingleModeVenusLoadRequest
+[umamusume.Http] Gallop.SingleModeVenusLoadResponse.CommonResponse
+    single_mode_load_common:Gallop.SingleModeLoadCommon, venus_data_set:Gallop.SingleModeVenusDataSet
+[umamusume.Http] Gallop.SingleModeVenusLoadResponse
+    data:Gallop.SingleModeVenusLoadResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusLoadTask
+    postData:System.Byte[], onSuccess:System.Action<Gallop.SingleModeVenusLoadResponse>, onError:System.Action<Cute.Http.ErrorType,System.Int32,Gallop.SingleModeVenusLoadResponse>, headers:System.Collections.Generic.Dictionary<System.String,System.String>, request:Cute.Http.IWebRequest
+[umamusume.Http] Gallop.SingleModeVenusMultiRaceReserveRequest
+    single_mode_multi_race_reserve_request_common:Gallop.SingleModeMultiRaceReserveRequestCommon
+[umamusume.Http] Gallop.SingleModeVenusMultiRaceReserveResponse.CommonResponse
+    reserved_race_info:Gallop.SingleModeReservedRaceInfo, venus_data_set:Gallop.SingleModeVenusDataSet
+[umamusume.Http] Gallop.SingleModeVenusMultiRaceReserveResponse
+    data:Gallop.SingleModeVenusMultiRaceReserveResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusMultiRaceReserveTask
+    postData:System.Byte[], onSuccess:System.Action<Gallop.SingleModeVenusMultiRaceReserveResponse>, onError:System.Action<Cute.Http.ErrorType,System.Int32,Gallop.SingleModeVenusMultiRaceReserveResponse>, headers:System.Collections.Generic.Dictionary<System.String,System.String>, request:Cute.Http.IWebRequest
+[umamusume.Http] Gallop.SingleModeVenusRaceAnalyzeRequest
+    single_mode_race_analyze_request_common:Gallop.SingleModeRaceAnalyzeRequestCommon
+[umamusume.Http] Gallop.SingleModeVenusRaceAnalyzeResponse.CommonResponse
+    race_horse_data_array:Gallop.RaceHorseData[]
+[umamusume.Http] Gallop.SingleModeVenusRaceAnalyzeResponse
+    data:Gallop.SingleModeVenusRaceAnalyzeResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusRaceAnalyzeTask
+    postData:System.Byte[], onSuccess:System.Action<Gallop.SingleModeVenusRaceAnalyzeResponse>, onError:System.Action<Cute.Http.ErrorType,System.Int32,Gallop.SingleModeVenusRaceAnalyzeResponse>, headers:System.Collections.Generic.Dictionary<System.String,System.String>, request:Cute.Http.IWebRequest
+[umamusume.Http] Gallop.SingleModeVenusRaceEndRequest
+    single_mode_race_end_request_common:Gallop.SingleModeRaceEndRequestCommon
+[umamusume.Http] Gallop.SingleModeVenusRaceEndResponse.CommonResponse
+    race_reward_info:Gallop.CharaRaceReward, chara_info:Gallop.SingleModeChara, home_info:Gallop.SingleModeHomeInfo, live_reward:Gallop.LiveRewardInfo, race_history:Gallop.SingleRaceHistory[], win_saddle_id_array:System.Int32[], race_condition_array:Gallop.SingleModeRaceCondition[], add_trophy_info:Gallop.LoginUserTrophyInfo, trophy_reward_info:Gallop.RaceRewardData, reward_summary_info:Gallop.RewardSummaryInfo, race_add_reward_info:Gallop.SingleModeRaceAddRewardInfo[], venus_data_set:Gallop.SingleModeVenusDataSet
+[umamusume.Http] Gallop.SingleModeVenusRaceEndResponse
+    data:Gallop.SingleModeVenusRaceEndResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusRaceEndTask
+    postData:System.Byte[], onSuccess:System.Action<Gallop.SingleModeVenusRaceEndResponse>, onError:System.Action<Cute.Http.ErrorType,System.Int32,Gallop.SingleModeVenusRaceEndResponse>, headers:System.Collections.Generic.Dictionary<System.String,System.String>, request:Cute.Http.IWebRequest
+[umamusume.Http] Gallop.SingleModeVenusRaceEntryRequest
+    single_mode_race_entry_request_common:Gallop.SingleModeRaceEntryRequestCommon
+[umamusume.Http] Gallop.SingleModeVenusRaceEntryResponse.CommonResponse
+    chara_info:Gallop.SingleModeChara, home_info:Gallop.SingleModeHomeInfo, race_start_info:Gallop.SingleRaceStartInfo, unchecked_event_array:Gallop.SingleModeEventInfo[], venus_data_set:Gallop.SingleModeVenusDataSet
+[umamusume.Http] Gallop.SingleModeVenusRaceEntryResponse
+    data:Gallop.SingleModeVenusRaceEntryResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusRaceEntryTask
+    postData:System.Byte[], onSuccess:System.Action<Gallop.SingleModeVenusRaceEntryResponse>, onError:System.Action<Cute.Http.ErrorType,System.Int32,Gallop.SingleModeVenusRaceEntryResponse>, headers:System.Collections.Generic.Dictionary<System.String,System.String>, request:Cute.Http.IWebRequest
+[umamusume.Http] Gallop.SingleModeVenusRaceOutRequest
+    single_mode_race_out_request_common:Gallop.SingleModeRaceOutRequestCommon
+[umamusume.Http] Gallop.SingleModeVenusRaceOutResponse.CommonResponse
+    chara_info:Gallop.SingleModeChara, home_info:Gallop.SingleModeHomeInfo, unchecked_event_array:Gallop.SingleModeEventInfo[], venus_data_set:Gallop.SingleModeVenusDataSet
+[umamusume.Http] Gallop.SingleModeVenusRaceOutResponse
+    data:Gallop.SingleModeVenusRaceOutResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusRaceOutTask
+    postData:System.Byte[], onSuccess:System.Action<Gallop.SingleModeVenusRaceOutResponse>, onError:System.Action<Cute.Http.ErrorType,System.Int32,Gallop.SingleModeVenusRaceOutResponse>, headers:System.Collections.Generic.Dictionary<System.String,System.String>, request:Cute.Http.IWebRequest
+[umamusume.Http] Gallop.SingleModeVenusRaceStartRequest
+    single_mode_race_start_request_common:Gallop.SingleModeRaceStartRequestCommon
+[umamusume.Http] Gallop.SingleModeVenusRaceStartResponse.CommonResponse
+    race_start_info:Gallop.SingleRaceStartInfo, race_scenario:System.String
+[umamusume.Http] Gallop.SingleModeVenusRaceStartResponse
+    data:Gallop.SingleModeVenusRaceStartResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusRaceStartTask
+    postData:System.Byte[], onSuccess:System.Action<Gallop.SingleModeVenusRaceStartResponse>, onError:System.Action<Cute.Http.ErrorType,System.Int32,Gallop.SingleModeVenusRaceStartResponse>, headers:System.Collections.Generic.Dictionary<System.String,System.String>, request:Cute.Http.IWebRequest
+[umamusume.Http] Gallop.SingleModeVenusSaveSkillFilterSetRequest
+    setting_array:Gallop.SingleModeSkillFilterSet[]
+[umamusume.Http] Gallop.SingleModeVenusSaveSkillFilterSetResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusSaveSkillFilterSetResponse
+    data:Gallop.SingleModeVenusSaveSkillFilterSetResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusSaveSkillFilterSetTask
+    postData:System.Byte[], onSuccess:System.Action<Gallop.SingleModeVenusSaveSkillFilterSetResponse>, onError:System.Action<Cute.Http.ErrorType,System.Int32,Gallop.SingleModeVenusSaveSkillFilterSetResponse>, headers:System.Collections.Generic.Dictionary<System.String,System.String>, request:Cute.Http.IWebRequest
+[umamusume.Http] Gallop.SingleModeVenusSelectSuccessionRequest
+    select_succession_request_common:Gallop.SelectSuccessionRequestCommon
+[umamusume.Http] Gallop.SingleModeVenusSelectSuccessionResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusSelectSuccessionResponse
+    data:Gallop.SingleModeVenusSelectSuccessionResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusSelectSuccessionTask
+    postData:System.Byte[], onSuccess:System.Action<Gallop.SingleModeVenusSelectSuccessionResponse>, onError:System.Action<Cute.Http.ErrorType,System.Int32,Gallop.SingleModeVenusSelectSuccessionResponse>, headers:System.Collections.Generic.Dictionary<System.String,System.String>, request:Cute.Http.IWebRequest
+[umamusume.Http] Gallop.SingleModeVenusSpiritUseRequest
+    current_turn:System.Int32
+[umamusume.Http] Gallop.SingleModeVenusSpiritUseResponse.CommonResponse
+    chara_info:Gallop.SingleModeChara, home_info:Gallop.SingleModeHomeInfo, venus_data_set:Gallop.SingleModeVenusDataSet
+[umamusume.Http] Gallop.SingleModeVenusSpiritUseResponse
+    data:Gallop.SingleModeVenusSpiritUseResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusSpiritUseTask
+    postData:System.Byte[], onSuccess:System.Action<Gallop.SingleModeVenusSpiritUseResponse>, onError:System.Action<Cute.Http.ErrorType,System.Int32,Gallop.SingleModeVenusSpiritUseResponse>, headers:System.Collections.Generic.Dictionary<System.String,System.String>, request:Cute.Http.IWebRequest
+[umamusume.Http] Gallop.SingleModeVenusStartRequest
+    single_mode_start_request_common:Gallop.SingleModeStartRequestCommon
+[umamusume.Http] Gallop.SingleModeVenusStartResponse.CommonResponse
+    single_mode_start_common:Gallop.SingleModeStartCommon, venus_data_set:Gallop.SingleModeVenusDataSet
+[umamusume.Http] Gallop.SingleModeVenusStartResponse
+    data:Gallop.SingleModeVenusStartResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusStartTask
+    postData:System.Byte[], onSuccess:System.Action<Gallop.SingleModeVenusStartResponse>, onError:System.Action<Cute.Http.ErrorType,System.Int32,Gallop.SingleModeVenusStartResponse>, headers:System.Collections.Generic.Dictionary<System.String,System.String>, request:Cute.Http.IWebRequest
+[umamusume.Http] Gallop.SingleModeVenusVenusRaceContinueRequest
+    continue_type:System.Int32, current_turn:System.Int32
+[umamusume.Http] Gallop.SingleModeVenusVenusRaceContinueResponse.CommonResponse
+    chara_info:Gallop.SingleModeChara, home_info:Gallop.SingleModeHomeInfo, user_item:Gallop.UserItem, venus_data_set:Gallop.SingleModeVenusDataSet
+[umamusume.Http] Gallop.SingleModeVenusVenusRaceContinueResponse
+    data:Gallop.SingleModeVenusVenusRaceContinueResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusVenusRaceContinueTask
+    postData:System.Byte[], onSuccess:System.Action<Gallop.SingleModeVenusVenusRaceContinueResponse>, onError:System.Action<Cute.Http.ErrorType,System.Int32,Gallop.SingleModeVenusVenusRaceContinueResponse>, headers:System.Collections.Generic.Dictionary<System.String,System.String>, request:Cute.Http.IWebRequest
+[umamusume.Http] Gallop.SingleModeVenusVenusRaceEndRequest
+    current_turn:System.Int32
+[umamusume.Http] Gallop.SingleModeVenusVenusRaceEndResponse.CommonResponse
+    chara_info:Gallop.SingleModeChara, reward_summary_info:Gallop.RewardSummaryInfo, race_add_reward_info:Gallop.SingleModeRaceAddRewardInfo[], venus_data_set:Gallop.SingleModeVenusDataSet, add_trophy_info:Gallop.LoginUserTrophyInfo, trophy_reward_info:Gallop.RaceRewardData, win_saddle_id_array:System.Int32[], race_history:Gallop.SingleRaceHistory[]
+[umamusume.Http] Gallop.SingleModeVenusVenusRaceEndResponse
+    data:Gallop.SingleModeVenusVenusRaceEndResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusVenusRaceEndTask
+    postData:System.Byte[], onSuccess:System.Action<Gallop.SingleModeVenusVenusRaceEndResponse>, onError:System.Action<Cute.Http.ErrorType,System.Int32,Gallop.SingleModeVenusVenusRaceEndResponse>, headers:System.Collections.Generic.Dictionary<System.String,System.String>, request:Cute.Http.IWebRequest
+[umamusume.Http] Gallop.SingleModeVenusVenusRaceEntryRequest
+    current_turn:System.Int32
+[umamusume.Http] Gallop.SingleModeVenusVenusRaceEntryResponse.CommonResponse
+    chara_info:Gallop.SingleModeChara, venus_data_set:Gallop.SingleModeVenusDataSet
+[umamusume.Http] Gallop.SingleModeVenusVenusRaceEntryResponse
+    data:Gallop.SingleModeVenusVenusRaceEntryResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusVenusRaceEntryTask
+    postData:System.Byte[], onSuccess:System.Action<Gallop.SingleModeVenusVenusRaceEntryResponse>, onError:System.Action<Cute.Http.ErrorType,System.Int32,Gallop.SingleModeVenusVenusRaceEntryResponse>, headers:System.Collections.Generic.Dictionary<System.String,System.String>, request:Cute.Http.IWebRequest
+[umamusume.Http] Gallop.SingleModeVenusVenusRaceOutRequest
+    current_turn:System.Int32
+[umamusume.Http] Gallop.SingleModeVenusVenusRaceOutResponse.CommonResponse
+    unchecked_event_array:Gallop.SingleModeEventInfo[], chara_info:Gallop.SingleModeChara, venus_data_set:Gallop.SingleModeVenusDataSet
+[umamusume.Http] Gallop.SingleModeVenusVenusRaceOutResponse
+    data:Gallop.SingleModeVenusVenusRaceOutResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusVenusRaceOutTask
+    postData:System.Byte[], onSuccess:System.Action<Gallop.SingleModeVenusVenusRaceOutResponse>, onError:System.Action<Cute.Http.ErrorType,System.Int32,Gallop.SingleModeVenusVenusRaceOutResponse>, headers:System.Collections.Generic.Dictionary<System.String,System.String>, request:Cute.Http.IWebRequest
+[umamusume.Http] Gallop.SingleModeVenusVenusRaceStartRequest
+    is_short:System.Int32, current_turn:System.Int32
+[umamusume.Http] Gallop.SingleModeVenusVenusRaceStartResponse.CommonResponse
+    chara_info:Gallop.SingleModeChara, venus_data_set:Gallop.SingleModeVenusDataSet
+[umamusume.Http] Gallop.SingleModeVenusVenusRaceStartResponse
+    data:Gallop.SingleModeVenusVenusRaceStartResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusVenusRaceStartTask
+    postData:System.Byte[], onSuccess:System.Action<Gallop.SingleModeVenusVenusRaceStartResponse>, onError:System.Action<Cute.Http.ErrorType,System.Int32,Gallop.SingleModeVenusVenusRaceStartResponse>, headers:System.Collections.Generic.Dictionary<System.String,System.String>, request:Cute.Http.IWebRequest
+[umamusume.Http] Gallop.SingleModeVenusVenusSpiritHistoryRequest
+    current_turn:System.Int32
+[umamusume.Http] Gallop.SingleModeVenusVenusSpiritHistoryResponse.CommonResponse
+    spirit_history_info_array:Gallop.SingleModeVenusSpiritHistoryInfo[]
+[umamusume.Http] Gallop.SingleModeVenusVenusSpiritHistoryResponse
+    data:Gallop.SingleModeVenusVenusSpiritHistoryResponse.CommonResponse
+[umamusume.Http] Gallop.SingleModeVenusVenusSpiritHistoryTask
+    postData:System.Byte[], onSuccess:System.Action<Gallop.SingleModeVenusVenusSpiritHistoryResponse>, onError:System.Action<Cute.Http.ErrorType,System.Int32,Gallop.SingleModeVenusVenusSpiritHistoryResponse>, headers:System.Collections.Generic.Dictionary<System.String,System.String>, request:Cute.Http.IWebRequest
+[umamusume.Http] Gallop.SingleModeChara
+    single_mode_chara_id:System.Int32, card_id:System.Int32, chara_grade:System.Int32, speed:System.Int32, stamina:System.Int32, power:System.Int32, wiz:System.Int32, guts:System.Int32, vital:System.Int32, max_speed:System.Int32, max_stamina:System.Int32, max_power:System.Int32, max_wiz:System.Int32, max_guts:System.Int32, default_max_speed:System.Int32, default_max_stamina:System.Int32, default_max_power:System.Int32, default_max_wiz:System.Int32, default_max_guts:System.Int32, max_vital:System.Int32, motivation:System.Int32, fans:System.Int32, rarity:System.Int32, race_program_id:System.Int32, reserve_race_program_id:System.Int32, race_running_style:System.Int32, is_short_race:System.Int32, talent_level:System.Int32, skill_array:Gallop.SkillData[], disable_skill_id_array:System.Int32[], skill_tips_array:Gallop.SkillTips[], support_card_array:Gallop.SingleModeSupportCard[], succession_trained_chara_id_1:System.Int32, succession_trained_chara_id_2:System.Int32, proper_distance_short:System.Int32, proper_distance_mile:System.Int32, proper_distance_middle:System.Int32, proper_distance_long:System.Int32, proper_running_style_nige:System.Int32, proper_running_style_senko:System.Int32, proper_running_style_sashi:System.Int32, proper_running_style_oikomi:System.Int32, proper_ground_turf:System.Int32, proper_ground_dirt:System.Int32, turn:System.Int32, skill_point:System.Int32, short_cut_state:System.Int32, state:System.Int32, playing_state:System.Int32, scenario_id:System.Int32, route_id:System.Int32, start_time:System.String, evaluation_info_array:Gallop.EvaluationInfo[], training_level_info_array:Gallop.TrainingLevelInfo[], nickname_id_array:System.Int32[], chara_effect_id_array:System.Int32[], route_race_id_array:System.Int32[], guest_outing_info_array:Gallop.GuestOutingInfo[], skill_upgrade_info_array:Gallop.SingleModeSkillUpgrade[], is_non_short_cut_unchecked_event:System.Int32
+[umamusume.Http] Gallop.SingleModeVenusActiveSpiritEffect
+    chara_id:System.Int32, effect_group_id:System.Int32, begin_turn:System.Int32, end_turn:System.Int32
+[umamusume.Http] Gallop.SingleModeVenusCharaCommandInfo
+    command_type:System.Int32, command_id:System.Int32, spirit_id:System.Int32, is_boost:System.Int32
+[umamusume.Http] Gallop.SingleModeVenusCharaInfo
+    chara_id:System.Int32, venus_level:System.Int32
+[umamusume.Http] Gallop.SingleModeVenusCommandInfo
+    command_type:System.Int32, command_id:System.Int32, params_inc_dec_info_array:Gallop.SingleModeParamsIncDecInfo[]
+[umamusume.Http] Gallop.SingleModeVenusDataSet
+    race_start_info:Gallop.SingleRaceStartInfo, race_scenario:System.String, command_info_array:Gallop.SingleModeVenusCommandInfo[], evaluation_info_array:Gallop.SingleModeVenusEvaluationInfo[], spirit_info_array:Gallop.SingleModeVenusSpiritInfo[], venus_spirit_active_effect_info_array:Gallop.SingleModeVenusActiveSpiritEffect[], venus_chara_info_array:Gallop.SingleModeVenusCharaInfo[], venus_chara_command_info_array:Gallop.SingleModeVenusCharaCommandInfo[], venus_race_condition:Gallop.SingleModeRaceCondition, venus_race_history_array:Gallop.SingleModeVenusRaceHistory[], race_reward_info:Gallop.CharaRaceReward, live_item_id:System.Int32
+[umamusume.Http] Gallop.SingleModeVenusEvaluationInfo
+    target_id:System.Int32, chara_id:System.Int32, member_state:System.Int32
+[umamusume.Http] Gallop.SingleModeVenusRaceHistory
+    race_num:System.Int32, turn:System.Int32, result_rank:System.Int32
+[umamusume.Http] Gallop.SingleModeVenusSpiritHistoryInfo
+    set_id:System.Int32, spirit_info_array:Gallop.SingleModeVenusSpiritInfo[], venus_spirit_active_effect_info_array:Gallop.SingleModeVenusActiveSpiritEffect[]
+[umamusume.Http] Gallop.SingleModeVenusSpiritInfo
+    spirit_num:System.Int32, spirit_id:System.Int32, effect_group_id:System.Int32
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusActiveSpiritEffectFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusChangeRunningStyleRequestFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusChangeRunningStyleResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusChangeRunningStyleResponse_CommonResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusChangeShortCutRequestFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusChangeShortCutResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusChangeShortCutResponse_CommonResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusCharaCommandInfoFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusCharaInfoFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusCheckEventRequestFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusCheckEventResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusCheckEventResponse_CommonResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusCommandInfoFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusContinueRequestFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusContinueResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusContinueResponse_CommonResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusDataSetFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusEvaluationInfoFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusExecCommandRequestFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusExecCommandResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusExecCommandResponse_CommonResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusFactorLotteryRequestFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusFactorLotteryResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusFactorLotteryResponse_CommonResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusFactorOrderLoadRequestFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusFactorOrderLoadResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusFactorOrderLoadResponse_CommonResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusFactorReloadRequestFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusFactorReloadResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusFactorReloadResponse_CommonResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusFactorRelotteryEndRequestFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusFactorRelotteryEndResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusFactorRelotteryEndResponse_CommonResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusFactorSelectRequestFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusFactorSelectResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusFactorSelectResponse_CommonResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusFinishClawCraneRequestFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusFinishClawCraneResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusFinishClawCraneResponse_CommonResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusFinishRequestFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusFinishResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusFinishResponse_CommonResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusGainSkillsRequestFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusGainSkillsResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusGainSkillsResponse_CommonResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusGetChoiceRewardRequestFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusGetChoiceRewardResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusGetChoiceRewardResponse_CommonResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusLoadRequestFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusLoadResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusLoadResponse_CommonResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusMultiRaceReserveRequestFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusMultiRaceReserveResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusMultiRaceReserveResponse_CommonResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusRaceAnalyzeRequestFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusRaceAnalyzeResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusRaceAnalyzeResponse_CommonResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusRaceEndRequestFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusRaceEndResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusRaceEndResponse_CommonResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusRaceEntryRequestFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusRaceEntryResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusRaceEntryResponse_CommonResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusRaceHistoryFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusRaceOutRequestFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusRaceOutResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusRaceOutResponse_CommonResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusRaceStartRequestFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusRaceStartResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusRaceStartResponse_CommonResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusSaveSkillFilterSetRequestFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusSaveSkillFilterSetResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusSaveSkillFilterSetResponse_CommonResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusSelectSuccessionRequestFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusSelectSuccessionResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusSelectSuccessionResponse_CommonResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusSpiritHistoryInfoFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusSpiritInfoFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusSpiritUseRequestFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusSpiritUseResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusSpiritUseResponse_CommonResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusStartRequestFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusStartResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusStartResponse_CommonResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusVenusRaceContinueRequestFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusVenusRaceContinueResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusVenusRaceContinueResponse_CommonResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusVenusRaceEndRequestFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusVenusRaceEndResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusVenusRaceEndResponse_CommonResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusVenusRaceEntryRequestFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusVenusRaceEntryResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusVenusRaceEntryResponse_CommonResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusVenusRaceOutRequestFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusVenusRaceOutResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusVenusRaceOutResponse_CommonResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusVenusRaceStartRequestFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusVenusRaceStartResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusVenusRaceStartResponse_CommonResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusVenusSpiritHistoryRequestFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusVenusSpiritHistoryResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
+[umamusume.Http] Gallop.MsgPack.Formatters.SingleModeVenusVenusSpiritHistoryResponse_CommonResponseFormatter
+    ____keyMapping:MessagePack.Internal.AutomataDictionary, ____stringByteKeys:System.Byte[][]
