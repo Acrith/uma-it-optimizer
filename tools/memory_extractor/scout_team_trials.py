@@ -43,6 +43,7 @@ setTimeout(() => {
       const isNull = v => v === null || v === undefined || (typeof v.isNull === 'function' && v.isNull());
       const tname = f => (f.type && f.type.name) || '?';
       const classes = {};
+      const scen = [];
 
       // 1. Layouts (metadata only), who holds a race history, and the history helper's methods.
       ['umamusume', 'umamusume.Http'].forEach(asm => {
@@ -82,6 +83,18 @@ setTimeout(() => {
         if (typeof v === 'number' || typeof v === 'boolean') return v;
         if (typeof v === 'bigint') return v.toString();
         if (/Obscured(Int|Bool|Short|Byte)/.test(t)) return num(v);
+        if (/ObscuredString/.test(t) && lim.scenario) {
+          // A race's simulation (what Replay plays): its raw bytes go to the host, decoded there.
+          try {
+            const h = v.field('hiddenValue').value;
+            const key = v.field('currentCryptoKey').value;
+            if (isNull(h)) return null;
+            const size = h.length * (h.elementSize || 1);
+            const i = scen.length;
+            scen.push({key: isNull(key) ? null : key.content, size: size, bytes: h.elements.handle.readByteArray(size)});
+            return {scenario: i, bytes: size};
+          } catch (e) { return '<scenario err ' + e.message + '>'; }
+        }
         if (/Obscured/.test(t)) return '<' + t + '>';
         if (t === 'System.String') {
           try { const s = v.content; return s == null ? null : (s.length > 120 ? {len: s.length} : s); } catch (e) { return '<str>'; }
@@ -144,7 +157,7 @@ setTimeout(() => {
         const FULL = {depth: 9, cap: 20};
         if (!isNull(st)) out.round = {
           state: dump(field(st, '<CurrentState>k__BackingField'), 'enum', 0, FULL),
-          result: dump(field(st, '<Result>k__BackingField'), 'Gallop.WorkTeamStadiumData.TeamStadiumResult', 0, FULL),
+          result: dump(field(st, '<Result>k__BackingField'), 'Gallop.WorkTeamStadiumData.TeamStadiumResult', 0, {depth: 9, cap: 20, scenario: true}),
           opponent: dump(field(st, '<OpponentData>k__BackingField'), 'Gallop.WorkTeamStadiumData.OpponentData', 0, {depth: 6, cap: 20}),
           all_race_end: dump(field(tsd, '<TeamStadiumAllRaceEndInfo>k__BackingField'), 'Gallop.TeamStadiumAllRaceEndInfo', 0, FULL),
           deck: dump(field(tsd, '<TeamStadiumDeckInfo>k__BackingField'), 'Gallop.TeamStadiumDeckInfo', 0, {depth: 5, cap: 20}),
@@ -171,6 +184,7 @@ setTimeout(() => {
           out.history = found.slice(0, 2).map(h => dump(h, name, 0, {depth: 8, cap: 40}));
         }
       }
+      scen.forEach((x, i) => send({type: 'scenario', index: i, key: x.key, size: x.size}, x.bytes));
       send({type: 'result', data: out});
     } catch (e) {
       send({type: 'fatal', err: e.message, stack: e.stack});
@@ -201,7 +215,12 @@ def main() -> int:
             done["error"] = msg.get("description")
             return
         p = msg["payload"]
-        if p.get("type") == "result":
+        if p.get("type") == "scenario" and _data is not None:
+            base = out_dir / f"team_trials_{label}_scenario{p['index']}"
+            base.with_suffix(".bin").write_bytes(_data)
+            base.with_suffix(".key").write_text(p.get("key") or "", encoding="utf-8")
+            print(f"[+] race simulation {p['index']}: {p['size']} bytes")
+        elif p.get("type") == "result":
             done["result"] = p["data"]
         elif p.get("type") == "fatal":
             done["error"] = f"{p.get('err')}\n{p.get('stack')}"
