@@ -210,6 +210,17 @@ setTimeout(() => {
           }
           out.screen.layout = lay;
           out.screen.values = dump(ctl, typeOf(ctl), 0, {depth: 3, cap: 4});
+          // Edit Team (2026-12-08): the team as edited (_deckBuilder._tempDeckInfo) beside the saved one (DeckInfo), as
+          // [race, member, trained id, style] (a style changed and not saved should differ).
+          if (typeOf(ctl) === 'Gallop.TeamStadiumDeckViewController') {
+            const ev = v => { if (isNull(v)) return null; if (typeof v === 'number') return v; try { return v.field('value__').value; } catch (e) { return String(v); } };
+            const rows = info => { try { const l = field(info, '_memberList'); const n = l.field('_size').value; const it = l.field('_items').value; const o = [];
+              for (let i = 0; i < n; i++) { const m = it.get(i); const c = field(m, '_trainedCharaData');
+                o.push([field(m, 'RaceNumber'), field(m, 'MemberId'), isNull(c) ? null : num(c.field('_id').value), ev(field(m, '_runningStyle'))]); } return o; } catch (e) { return '<' + e.message + '>'; } };
+            const b = field(ctl, '_deckBuilder');
+            out.screen.edit = {temp: rows(field(b, '_tempDeckInfo')), saved: rows(field(b, '<DeckInfo>k__BackingField')),
+              changed: field(b, '<IsDeckChanged>k__BackingField')};
+          }
           // Runner Selection: the list's pick (the uma clicked). Layouts only (metadata: a deep walk of these UI objects hit
           // an access violation, 2026-12-08), for PartsRaceEntryCharacterSelect and the types its pick fields hold.
           const img = Il2Cpp.domain.assembly('umamusume').image;
@@ -325,6 +336,10 @@ def main() -> int:
     for f in (sc.get("layout") or [])[:60]:
         if any(w in f.lower() for w in ("select", "chara", "trained", "current", "index", "focus", "member", "deck")):
             print(f"    {f}")
+    if sc.get("edit"):
+        e = sc["edit"]
+        diff = [(a, b) for a, b in zip(e["temp"], e["saved"]) if a != b] if isinstance(e["temp"], list) and isinstance(e["saved"], list) else e
+        print(f"[+] edit: changed {e.get('changed')}, temp vs saved differ in {diff}")
     if sc.get("pick"):
         print(f"[+] pick: {json.dumps({k: v for k, v in sc['pick'].items() if k != 'deck'})}")
     if r.get("screen_error"):
