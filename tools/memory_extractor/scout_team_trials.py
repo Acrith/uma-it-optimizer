@@ -15,6 +15,9 @@ How (Windows, the game running, the Companion CLOSED: one agent at a time):
   - once on a round's results screen, after its races (never while a race plays: attaching around races crashed the
     game twice, 2026-11-28/29):                                             py -3 scout_team_trials.py result
   - once on the Race History screen (the Race History dialog open: past rounds; ONE heap scan, a short pause):  py -3 scout_team_trials.py history
+  - on Runner Selection with an uma clicked (2026-12-08: which uma the list has selected; every run also reads the open
+    screen's controller, no scan), twice with different umas clicked to tell the selection apart:
+                                                                            py -3 scout_team_trials.py select1 / select2
 Each run writes %TEMP%\\uma-scout\\<UTC date>\\team_trials_<label>.json and prints a short summary: outside the
 repository on purpose (this repository is public; Team Trials data can hold other trainers' names and ids). Only
 layouts (metadata) belong in scout_logs.
@@ -184,6 +187,63 @@ setTimeout(() => {
           out.history = found.slice(0, 2).map(h => dump(h, name, 0, {depth: 8, cap: 40}));
         }
       }
+      // 4. The screen open now (SceneManager's current view and its child, as the Companion's setup read finds them; no
+      // scan): its fields a few levels deep. On Runner Selection: where the uma clicked in the list lives (2026-12-08).
+      try {
+        const sm = (() => {
+          const S = Il2Cpp.domain.assembly('umamusume').image.class('Gallop.SceneManager');
+          for (let c = S; c; c = c.parent) for (const f of c.fields) if (f.isStatic && tname(f) === 'Gallop.SceneManager') return f.value;
+          return null;
+        })();
+        const hub = isNull(sm) ? null : field(sm, '_currentViewController');
+        const typeOf = o => { try { return o.class.type.name; } catch (e) { return null; } };
+        const child = isNull(hub) ? null : field(hub, '<ChildCurrentController>k__BackingField');
+        out.screen = {hub: typeOf(hub), child: isNull(child) ? null : typeOf(child)};
+        const ctl = isNull(child) ? hub : child;
+        if (!isNull(ctl)) {
+          const k = ctl.class;
+          const lay = [];
+          for (let c = k; c; c = c.parent) {
+            const cn = (c.type && c.type.name) || '';
+            if (/^(UnityEngine|System)\./.test(cn)) break;
+            c.fields.forEach(f => { if (!f.isLiteral) lay.push(cn + '.' + f.name + ': ' + tname(f) + (f.isStatic ? ' (static)' : '')); });
+          }
+          out.screen.layout = lay;
+          out.screen.values = dump(ctl, typeOf(ctl), 0, {depth: 3, cap: 4});
+          // Runner Selection: the list's pick (the uma clicked). Layouts only (metadata: a deep walk of these UI objects hit
+          // an access violation, 2026-12-08), for PartsRaceEntryCharacterSelect and the types its pick fields hold.
+          const img = Il2Cpp.domain.assembly('umamusume').image;
+          const layOf = cls => { const l = []; try { for (let c = cls; c; c = c.parent) {
+            const cn = (c.type && c.type.name) || ''; if (/^(UnityEngine|System)\./.test(cn)) break;
+            c.fields.forEach(f => { if (!f.isLiteral) l.push(cn + '.' + f.name + ': ' + tname(f) + (f.isStatic ? ' (static)' : '')); }); } } catch (e) { l.push('<err ' + e.message + '>'); } return l; };
+          const find = n => { try { return img.class(n); } catch (e) { return null; } };
+          out.screen.pick_layouts = {};
+          for (const n of ['Gallop.PartsRaceEntryCharacterSelect', 'Gallop.CharacterButtonInfo', 'Gallop.PartsRaceEntryCharacterSelect.SetupParam',
+                           'Gallop.PartsCardListVertical', 'Gallop.PartsChangeBaseCharaInfoHeader', 'Gallop.PartsCharacterNamePlate']) {
+            const k = find(n); out.screen.pick_layouts[n] = k ? layOf(k) : null;
+          }
+          // The candidates, narrowly: plain numbers only (a trained uma by her _id, as the Companion's team read).
+          const ecs = field(field(ctl, '_view'), '<EntryCharacterSelect>k__BackingField');
+          const tid = c => { if (isNull(c)) return null; try { return num(c.field('_id').value); } catch (e) { return '<' + e.message + '>'; } };
+          const enumv = v => { if (isNull(v)) return null; if (typeof v === 'number') return v; try { return v.field('value__').value; } catch (e) { return String(v); } };
+          const btn = b => isNull(b) ? null : {id: field(b, 'Id'), trained: tid(field(b, '<TrainedChara>k__BackingField')),
+            style: (() => { try { return enumv(field(b, '<RunningStyleExternal>k__BackingField')); } catch (e) { return '<' + e.message + '>'; } })()};
+          const first = (arr) => { try { if (isNull(arr)) return null; if (arr.length !== undefined && arr.get) return arr.length ? tid(arr.get(0)) : 'empty';
+            const n = arr.field('_size').value; return n ? tid(arr.field('_items').value.get(0)) : 'empty'; } catch (e) { return '<' + e.message + '>'; } };
+          const g = (f) => { try { return f(); } catch (e) { return '<' + e.message + '>'; } };
+          if (!isNull(ecs)) out.screen.pick = {
+            race_num: g(() => field(ctl, '_raceNum')), member: g(() => field(ctl, '_selectedMemberId')), empty: g(() => field(ctl, '_isEmpty')),
+            current_button: g(() => btn(field(ecs, '_currentButtonInfo'))),
+            current_select_array: g(() => first(field(ecs, '_currentSelectDataArray'))),
+            selected_list: g(() => first(field(ecs, '_selectedDataList'))),
+            name_plate: g(() => tid(field(field(ecs, '_namePlate'), '_trainedCharaData'))),
+            header_button: g(() => btn(field(field(ecs, '_partsChangeBaseCharaInfoHeader'), '_buttonInfo'))),
+            list_selected_button: g(() => btn(field(field(ecs, '_cardList'), '_selectedButtonInfo'))),
+            deck: g(() => { const l = field(field(ctl, '_currentDeckInfo'), '_memberList'); const n = l.field('_size').value; const it = l.field('_items').value; const o = [];
+              for (let i = 0; i < n; i++) { const m = it.get(i); o.push([field(m, 'RaceNumber'), field(m, 'MemberId'), tid(field(m, '_trainedCharaData'))]); } return o; }),
+          };
+        }
+      } catch (e) { out.screen_error = e.message; }
       scen.forEach((x, i) => send({type: 'scenario', index: i, key: x.key, size: x.size}, x.bytes));
       send({type: 'result', data: out});
     } catch (e) {
@@ -260,6 +320,15 @@ def main() -> int:
     print(f"[+] history holders (metadata): {len(r.get('history_holders', []))}")
     for h in r.get("history_holders", [])[:12]:
         print(f"    {h}")
+    sc = r.get("screen") or {}
+    print(f"[+] screen: {sc.get('hub')} / {sc.get('child')}, {len(sc.get('layout') or [])} fields")
+    for f in (sc.get("layout") or [])[:60]:
+        if any(w in f.lower() for w in ("select", "chara", "trained", "current", "index", "focus", "member", "deck")):
+            print(f"    {f}")
+    if sc.get("pick"):
+        print(f"[+] pick: {json.dumps({k: v for k, v in sc['pick'].items() if k != 'deck'})}")
+    if r.get("screen_error"):
+        print(f"[!] screen: {r['screen_error']}")
     if r.get("history_scan"):
         print(f"[+] history scan: {r['history_scan']}")
     if r.get("history_error"):
