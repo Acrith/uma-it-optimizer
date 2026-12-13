@@ -283,13 +283,16 @@ def dump(mdb_path: Path, out_path: Path) -> dict:
         # `race` table has 1524 rows (all instances/reruns).
         # For enrichment, we just need id -> name.
         races: dict[str, dict] = {}
-        for r in con.execute("SELECT id, grade, entry_num FROM race"):
+        for r in con.execute("SELECT id, grade, entry_num, thumbnail_id FROM race"):
             rid = r["id"]
             races[str(rid)] = {
                 "id": rid,
                 "name": race_names.get(rid, f"?race:{rid}"),
                 "grade": r["grade"],
                 "entry_num": r["entry_num"],
+                # The banner's id (thum_race_rt_000_<id>_00): a race run under several ids shares one (JBC Classic
+                # 1105/1113/1116/1119/4928 -> 1105; 1,384 of 1,721 races differ from their own id, 2026-12-13).
+                "thumbnail_id": r["thumbnail_id"],
             }
 
         # ── single-mode program IDs (what shows up in RaceHistory.program_id) ─
