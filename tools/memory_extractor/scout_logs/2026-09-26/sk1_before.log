@@ -97,7 +97,7 @@
             .limit_break_count = 4
             .exp = 118185
             .training_partner_state = 0
-            .owner_viewer_id = 980561732103
+            .owner_viewer_id = <viewer 11>
             .rental_type = 0
       .succession_trained_chara_id_1 = 3010
       .succession_trained_chara_id_2 = 3060

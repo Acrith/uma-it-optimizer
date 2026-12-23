@@ -2654,16 +2654,16 @@
               .<TrainedCharaDataAccessor>k__BackingField = <Gallop.PlayerTrainedCharaDataAccessor>
         ._singleModeStartSuccessionUserInfoManager = <Gallop.SingleModeStartSuccessionUserInfoManager>
           ._managedInfoDic = <System.Collections.Generic.Dictionary<System.Int64,System.ValueTuple<Gallop.UserInfoAtFriend,System.Collections.Generic.HashSet<Gallop.SingleModeStartSuccessionUserInfoManager.UserInfoManageHash>>> count=69>
-            {710803400157} <?>
-            {753904287643} <?>
-            {549355546816} <?>
-            {509636483455} <?>
-            {577550907801} <?>
-            {822851740084} <?>
-            {642954802009} <?>
-            {400866763992} <?>
-            {648138823609} <?>
-            {341276444979} <?>
+            {<viewer 1>} <?>
+            {<viewer 2>} <?>
+            {<viewer 3>} <?>
+            {<viewer 4>} <?>
+            {<viewer 5>} <?>
+            {<viewer 6>} <?>
+            {<viewer 7>} <?>
+            {<viewer 8>} <?>
+            {<viewer 9>} <?>
+            {<viewer 10>} <?>
         .SuccessionTrainedChara_First = <Gallop.WorkTrainedCharaData.TrainedCharaData>
           ._id = 3010 (obscured)
           ._isSaved = 213 (obscured)

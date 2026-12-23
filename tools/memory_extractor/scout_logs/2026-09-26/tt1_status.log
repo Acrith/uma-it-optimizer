@@ -55,7 +55,7 @@
         .<OpponentViewerId>k__BackingField = <redacted>
         .<EvaluationPoint>k__BackingField = 297359 (obscured)
         .<UserData>k__BackingField = <Gallop.WorkTeamStadiumData.UserData>
-          .<ViewerId>k__BackingField = 2000875875 (obscured)
+          .<ViewerId>k__BackingField = <removed> (obscured)
           .<UserName>k__BackingField = 0 (obscured)
           .<HonorIconModel>k__BackingField = <Gallop.HonorModel>
             .<HonorId>k__BackingField = 410201
@@ -120,7 +120,7 @@
         .<WinningRewardGuaranteeStatus>k__BackingField = 0 (obscured)
         .<ServerData>k__BackingField = <Gallop.TeamStadiumOpponent>
           .strength = 3
-          .opponent_viewer_id = 749325185379
+          .opponent_viewer_id = <viewer 12>
           .evaluation_point = 297359
           .user_info = <Gallop.UserInfoAtFriend>
             .viewer_id = <redacted>

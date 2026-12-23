@@ -9,8 +9,8 @@ class = Gallop.WorkRoomMatchData.SavedRaceResultData
     .register_id [System.UInt64] = <object>
     .host_viewer_id [System.Int64] = <object>
     .race_instance_id [System.Int32] = 800095
-    .room_name [System.String] = "InyanyaCup ?1"
-    .message [System.String] = "May the best Umamusume win!"
+    .room_name [System.String] = <room_name removed>
+    .message [System.String] = <message removed>
     .season [System.Int32] = 2
     .weather [System.Int32] = 1
     .ground_condition [System.Int32] = 1
@@ -32,7 +32,7 @@ class = Gallop.WorkRoomMatchData.SavedRaceResultData
     [0] <Gallop.RaceHorseData>
       .viewer_id [System.Int64] = <object>
       .owner_viewer_id [System.Int64] = <object>
-      .trainer_name [System.String] = "Trubber"
+      .trainer_name [System.String] = "Trainer 1"
       .owner_trainer_name [System.String] = ""
       .single_mode_chara_id [System.Int32] = 1290
       .trained_chara_id [System.Int32] = 1290
@@ -120,7 +120,7 @@ class = Gallop.WorkRoomMatchData.SavedRaceResultData
     [1] <Gallop.RaceHorseData>
       .viewer_id [System.Int64] = <object>
       .owner_viewer_id [System.Int64] = <object>
-      .trainer_name [System.String] = "Lennox"
+      .trainer_name [System.String] = "Trainer 2"
       .owner_trainer_name [System.String] = ""
       .single_mode_chara_id [System.Int32] = 2156
       .trained_chara_id [System.Int32] = 2156
@@ -208,7 +208,7 @@ class = Gallop.WorkRoomMatchData.SavedRaceResultData
     [2] <Gallop.RaceHorseData>
       .viewer_id [System.Int64] = <object>
       .owner_viewer_id [System.Int64] = <object>
-      .trainer_name [System.String] = "Cano"
+      .trainer_name [System.String] = "Trainer 3"
       .owner_trainer_name [System.String] = ""
       .single_mode_chara_id [System.Int32] = 3185
       .trained_chara_id [System.Int32] = 3185
@@ -296,7 +296,7 @@ class = Gallop.WorkRoomMatchData.SavedRaceResultData
     [3] <Gallop.RaceHorseData>
       .viewer_id [System.Int64] = <object>
       .owner_viewer_id [System.Int64] = <object>
-      .trainer_name [System.String] = "BeUwUlf12"
+      .trainer_name [System.String] = "Trainer 4"
       .owner_trainer_name [System.String] = ""
       .single_mode_chara_id [System.Int32] = 4474
       .trained_chara_id [System.Int32] = 4474
@@ -384,7 +384,7 @@ class = Gallop.WorkRoomMatchData.SavedRaceResultData
     [4] <Gallop.RaceHorseData>
       .viewer_id [System.Int64] = <object>
       .owner_viewer_id [System.Int64] = <object>
-      .trainer_name [System.String] = "StarlitFire"
+      .trainer_name [System.String] = "Trainer 5"
       .owner_trainer_name [System.String] = ""
       .single_mode_chara_id [System.Int32] = 1711
       .trained_chara_id [System.Int32] = 1711
@@ -472,7 +472,7 @@ class = Gallop.WorkRoomMatchData.SavedRaceResultData
     [5] <Gallop.RaceHorseData>
       .viewer_id [System.Int64] = <object>
       .owner_viewer_id [System.Int64] = <object>
-      .trainer_name [System.String] = "Aisha AlSadhazi"
+      .trainer_name [System.String] = "Trainer 6"
       .owner_trainer_name [System.String] = ""
       .single_mode_chara_id [System.Int32] = 2323
       .trained_chara_id [System.Int32] = 2323
@@ -560,7 +560,7 @@ class = Gallop.WorkRoomMatchData.SavedRaceResultData
     [6] <Gallop.RaceHorseData>
       .viewer_id [System.Int64] = <object>
       .owner_viewer_id [System.Int64] = <object>
-      .trainer_name [System.String] = "Riso"
+      .trainer_name [System.String] = "Trainer 7"
       .owner_trainer_name [System.String] = ""
       .single_mode_chara_id [System.Int32] = 1038
       .trained_chara_id [System.Int32] = 1038
@@ -648,7 +648,7 @@ class = Gallop.WorkRoomMatchData.SavedRaceResultData
     [7] <Gallop.RaceHorseData>
       .viewer_id [System.Int64] = <object>
       .owner_viewer_id [System.Int64] = <object>
-      .trainer_name [System.String] = "Kezuke"
+      .trainer_name [System.String] = "Trainer 8"
       .owner_trainer_name [System.String] = ""
       .single_mode_chara_id [System.Int32] = 1776
       .trained_chara_id [System.Int32] = 1776
@@ -736,7 +736,7 @@ class = Gallop.WorkRoomMatchData.SavedRaceResultData
     [8] <Gallop.RaceHorseData>
       .viewer_id [System.Int64] = <object>
       .owner_viewer_id [System.Int64] = <object>
-      .trainer_name [System.String] = "Acrith"
+      .trainer_name [System.String] = "Trainer 9"
       .owner_trainer_name [System.String] = ""
       .single_mode_chara_id [System.Int32] = 2565
       .trained_chara_id [System.Int32] = 2565
@@ -824,7 +824,7 @@ class = Gallop.WorkRoomMatchData.SavedRaceResultData
     [9] <Gallop.RaceHorseData>
       .viewer_id [System.Int64] = <object>
       .owner_viewer_id [System.Int64] = <object>
-      .trainer_name [System.String] = "Yuuta"
+      .trainer_name [System.String] = "Trainer 10"
       .owner_trainer_name [System.String] = ""
       .single_mode_chara_id [System.Int32] = 3926
       .trained_chara_id [System.Int32] = 3926
@@ -912,7 +912,7 @@ class = Gallop.WorkRoomMatchData.SavedRaceResultData
     [10] <Gallop.RaceHorseData>
       .viewer_id [System.Int64] = <object>
       .owner_viewer_id [System.Int64] = <object>
-      .trainer_name [System.String] = "Ryada"
+      .trainer_name [System.String] = "Trainer 11"
       .owner_trainer_name [System.String] = ""
       .single_mode_chara_id [System.Int32] = 2261
       .trained_chara_id [System.Int32] = 2261
